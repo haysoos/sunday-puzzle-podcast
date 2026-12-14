@@ -16,7 +16,7 @@ import sys
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime, parsedate_to_datetime
 
 SOURCE_RSS = "https://feeds.npr.org/4473090/rss.xml"
@@ -87,24 +87,65 @@ def meta(page, name):
     return html.unescape(m.group(1)).strip() if m else ""
 
 
+WAYBACK = os.environ.get("NO_WAYBACK") != "1"
+
+
+def wayback(url):
+    """The Wayback Machine's copy of a page. It rate-limits hard (429, then
+    refused connections), so go slowly and back off for minutes when told to.
+    If the newest copy has no audio (e.g. a saved error page), try older ones."""
+    page = ""
+    for ts in ("2026", "2024", "2020"):
+        for attempt in range(3):
+            time.sleep(8)
+            try:
+                page = fetch(f"https://web.archive.org/web/{ts}id_/{url}")
+                break
+            except Exception as e:
+                if "404" in str(e):
+                    return page
+                print(f"  wayback busy ({e}); waiting 5 min", file=sys.stderr)
+                time.sleep(300)
+        if audio_for(url, page):
+            return page
+    return page
+
+
 def fetch_story(url):
-    """Fetch a story page; NPR blocks old numeric-ID URLs, so fall back to the
-    Wayback Machine's newest copy of the page."""
+    """Fetch a story page; NPR blocks old numeric-ID URLs (403)."""
     try:
         return fetch(url)
     except Exception as e:
-        if "403" not in str(e):
+        if "403" not in str(e) or not WAYBACK:
             raise
-    last = None
-    for attempt in range(4):
-        try:
-            time.sleep(3 + attempt * 10)
-            return fetch(f"https://web.archive.org/web/2026id_/{url}")
-        except Exception as e:
-            last = e
-            if "404" in str(e):
-                break
-    raise last
+    return wayback(url)
+
+
+def url_date(url):
+    y, mo, d = map(int, re.search(r"/(\d{4})/(\d{2})/(\d{2})/", url).groups())
+    return datetime(y, mo, d, 8, 0, tzinfo=timezone(timedelta(hours=-5)))
+
+
+def slug_title(url):
+    words = url.rstrip("/").split("/")[-1].replace("-", " ")
+    words = re.sub(r"^sunday puzzle\s*", "", words)
+    return "Sunday Puzzle: " + words[:1].upper() + words[1:] if words else "Sunday Puzzle"
+
+
+def guess_audio(url):
+    """Older episodes' mp3s follow date-based names; find one without fetching
+    the (blocked) story page."""
+    day = url_date(url)
+    slug = url.rstrip("/").split("/")[-1].replace("-", "_")
+    for dd in (day, day + timedelta(days=1)):
+        for name in (f"puzzle_{dd.month}-{dd.day}-{dd:%y}", f"puzzle_{dd:%m}-{dd:%d}-{dd:%y}",
+                     slug, f"puzzle_{dd.month}-{dd.day}-{dd:%Y}", "puzzle"):
+            mp3 = f"https://ondemand.npr.org/anon.npr-mp3/npr/wesun/{dd:%Y/%m}/{dd:%Y%m%d}_wesun_{name}.mp3"
+            size = head_size(mp3)
+            if size:
+                # Weekend Edition mp3s are 128 kbps: estimate the duration.
+                return {"audio": mp3, "size": size, "duration": size * 8 // 128000}, dd
+    return None, None
 
 
 def backfill(db, url_file):
@@ -112,36 +153,41 @@ def backfill(db, url_file):
     added = failed = 0
     urls = [u.strip() for u in open(url_file) if u.strip() and not u.startswith("#")]
     known_audio = {e["audio"] for e in db.values()}
-    for i, url in enumerate(urls):
+    for url in urls:
         if url in db:
             continue
-        try:
-            page = fetch_story(url)
-        except Exception as e:
-            print(f"skip (fetch failed: {e}): {url}", file=sys.stderr)
-            failed += 1
-            continue
-        a = audio_for(url, page)
-        if not a:
-            print(f"skip (no audio on page): {url}", file=sys.stderr)
-            continue
+        page, when = "", None
+        a, air = guess_audio(url) if re.search(r"/\d{4}/\d\d/\d\d/\d+/", url) else (None, None)
+        if a:
+            when = air
+        else:
+            try:
+                page = fetch_story(url)
+            except Exception as e:
+                print(f"skip (fetch failed: {e}): {url}", file=sys.stderr)
+                failed += 1
+                continue
+            a = audio_for(url, page)
+            if not a:
+                print(f"skip (no audio found): {url}", file=sys.stderr)
+                continue
         if a["audio"] in known_audio:
             continue
-        size = head_size(a["audio"])
-        if size is None:
-            print(f"skip (mp3 gone): {url}", file=sys.stderr)
-            continue
-        a["size"] = a["size"] or size
+        if not a["size"]:
+            size = head_size(a["audio"])
+            if size is None:
+                print(f"skip (mp3 gone): {url}", file=sys.stderr)
+                continue
+            a["size"] = size
         pub = re.search(r'"datePublished":"([^"]+)"', page)
         if pub:
             when = datetime.fromisoformat(pub.group(1).replace("Z", "+00:00"))
-        else:  # fall back to the date in the URL, 8am Eastern
-            y, mo, d = re.search(r"/(\d{4})/(\d{2})/(\d{2})/", url).groups()
-            when = datetime.fromisoformat(f"{y}-{mo}-{d}T08:00:00-05:00")
-        title = meta(page, "og:title") or url.rstrip("/").split("/")[-1].replace("-", " ").capitalize()
+        when = when or url_date(url)
+        title = meta(page, "og:title") or slug_title(url)
         db[url] = {
             "title": title,
-            "description": meta(page, "og:description") or meta(page, "description"),
+            "description": meta(page, "og:description") or meta(page, "description")
+            or "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
             "pubDate": format_datetime(when),
             "link": url,
             **a,
@@ -151,7 +197,6 @@ def backfill(db, url_file):
         print(f"added: {db[url]['pubDate'][:16]}  {title}")
         if added % 25 == 0:
             save_db(db)
-        time.sleep(1)
     return added, failed
 
 

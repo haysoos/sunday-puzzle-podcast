@@ -1,4 +1,1831 @@
 {
+  "https://www.npr.org/2017/02/05/513476303/sunday-puzzle-once-upon-a-time-these-names-would-have-been-easy-to-recall": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/02/20170205_wesun_sunday_puzzle_once_upon_a_time_these_names_would_have_been_easy_to_recall.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 387,
+    "link": "https://www.npr.org/2017/02/05/513476303/sunday-puzzle-once-upon-a-time-these-names-would-have-been-easy-to-recall",
+    "pubDate": "Sun, 05 Feb 2017 08:00:00 -0500",
+    "size": 6207879,
+    "title": "Sunday Puzzle: Once upon a time these names would have been easy to recall"
+  },
+  "https://www.npr.org/2017/02/12/514779079/sunday-puzzle-time-spent-in-the-kitchen-might-help-you-cook-up-an-answer": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/02/20170212_wesun_sunday_puzzle_time_spent_in_the_kitchen_might_help_you_cook_up_an_answer.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 382,
+    "link": "https://www.npr.org/2017/02/12/514779079/sunday-puzzle-time-spent-in-the-kitchen-might-help-you-cook-up-an-answer",
+    "pubDate": "Sun, 12 Feb 2017 08:00:00 -0500",
+    "size": 6114471,
+    "title": "Sunday Puzzle: Time spent in the kitchen might help you cook up an answer"
+  },
+  "https://www.npr.org/2017/02/19/516007834/sunday-puzzle-solving-this-puzzle-might-mean-a-few-outfit-changes": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/02/20170219_wesun_sunday_puzzle_solving_this_puzzle_might_mean_a_few_outfit_changes.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 372,
+    "link": "https://www.npr.org/2017/02/19/516007834/sunday-puzzle-solving-this-puzzle-might-mean-a-few-outfit-changes",
+    "pubDate": "Sun, 19 Feb 2017 08:00:00 -0500",
+    "size": 5960181,
+    "title": "Sunday Puzzle: Solving this puzzle might mean a few outfit changes"
+  },
+  "https://www.npr.org/2017/03/19/520595633/sunday-puzzle-youll-need-to-unscramble-the-opposition": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/03/20170319_wesun_sunday_puzzle_youll_need_to_unscramble_the_opposition.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 381,
+    "link": "https://www.npr.org/2017/03/19/520595633/sunday-puzzle-youll-need-to-unscramble-the-opposition",
+    "pubDate": "Sun, 19 Mar 2017 08:00:00 -0500",
+    "size": 6107382,
+    "title": "Sunday Puzzle: Youll need to unscramble the opposition"
+  },
+  "https://www.npr.org/2017/03/26/521446835/sunday-puzzle-keep-the-bookend-letters-from-these-words-to-make-new-ones": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/03/20170326_wesun_sunday_puzzle_keep_the_bookend_letters_from_these_words_to_make_new_ones.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 362,
+    "link": "https://www.npr.org/2017/03/26/521446835/sunday-puzzle-keep-the-bookend-letters-from-these-words-to-make-new-ones",
+    "pubDate": "Sun, 26 Mar 2017 08:00:00 -0500",
+    "size": 5805474,
+    "title": "Sunday Puzzle: Keep the bookend letters from these words to make new ones"
+  },
+  "https://www.npr.org/2017/04/09/523163961/sunday-puzzle-it-might-take-a-deep-dive-under-the-sea-to-solve-this-one": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/04/20170409_wesun_sunday_puzzle_it_might_take_a_deep_dive_under_the_sea_to_solve_this_one.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 404,
+    "link": "https://www.npr.org/2017/04/09/523163961/sunday-puzzle-it-might-take-a-deep-dive-under-the-sea-to-solve-this-one",
+    "pubDate": "Sun, 09 Apr 2017 08:00:00 -0500",
+    "size": 6473925,
+    "title": "Sunday Puzzle: It might take a deep dive under the sea to solve this one"
+  },
+  "https://www.npr.org/2017/04/23/525270836/sunday-puzzle-dont-go-chasing-waterfalls-please-stick-to-the-best-songs-to-solve": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/04/20170423_wesun_sunday_puzzle_dont_go_chasing_waterfalls_please_stick_to_the_best_songs_to_solve.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 384,
+    "link": "https://www.npr.org/2017/04/23/525270836/sunday-puzzle-dont-go-chasing-waterfalls-please-stick-to-the-best-songs-to-solve",
+    "pubDate": "Sun, 23 Apr 2017 08:00:00 -0500",
+    "size": 6153252,
+    "title": "Sunday Puzzle: Dont go chasing waterfalls please stick to the best songs to solve"
+  },
+  "https://www.npr.org/2017/05/07/527095222/name-your-favorite-weekend-tradition-in-two-words-sunday-puzzle": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/05/20170507_wesun_name_your_favorite_weekend_tradition_in_two_words_sunday_puzzle.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 342,
+    "link": "https://www.npr.org/2017/05/07/527095222/name-your-favorite-weekend-tradition-in-two-words-sunday-puzzle",
+    "pubDate": "Sun, 07 May 2017 08:00:00 -0500",
+    "size": 5473542,
+    "title": "Sunday Puzzle: Name your favorite weekend tradition in two words sunday puzzle"
+  },
+  "https://www.npr.org/2017/05/14/528335268/test-your-knowledge-with-the-sunday-puzzle": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/05/20170514_wesun_puzzle_5-14-17.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 397,
+    "link": "https://www.npr.org/2017/05/14/528335268/test-your-knowledge-with-the-sunday-puzzle",
+    "pubDate": "Sun, 14 May 2017 08:00:00 -0500",
+    "size": 6359250,
+    "title": "Sunday Puzzle: Test your knowledge with the sunday puzzle"
+  },
+  "https://www.npr.org/2017/05/28/530412571/sunday-puzzle-math-is-necessary-to-solve-this-one-but-dont-get-fancy": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/05/20170528_wesun_sunday_puzzle_math_is_necessary_to_solve_this_one_but_dont_get_fancy.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 389,
+    "link": "https://www.npr.org/2017/05/28/530412571/sunday-puzzle-math-is-necessary-to-solve-this-one-but-dont-get-fancy",
+    "pubDate": "Sun, 28 May 2017 08:00:00 -0500",
+    "size": 6230814,
+    "title": "Sunday Puzzle: Math is necessary to solve this one but dont get fancy"
+  },
+  "https://www.npr.org/2017/06/04/531413242/sunday-puzzle-all-answers-have-alliterations-that-are-absolutely-necessary": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/06/20170604_wesun_sunday_puzzle_all_answers_have_alliterations_that_are_absolutely_necessary.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 376,
+    "link": "https://www.npr.org/2017/06/04/531413242/sunday-puzzle-all-answers-have-alliterations-that-are-absolutely-necessary",
+    "pubDate": "Sun, 04 Jun 2017 08:00:00 -0500",
+    "size": 6023565,
+    "title": "Sunday Puzzle: All answers have alliterations that are absolutely necessary"
+  },
+  "https://www.npr.org/2017/06/11/532416911/sunday-puzzle-bbc-do-you-know-what-it-stands-for": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/06/20170611_wesun_sunday_puzzle_bbc_do_you_know_what_it_stands_for.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 414,
+    "link": "https://www.npr.org/2017/06/11/532416911/sunday-puzzle-bbc-do-you-know-what-it-stands-for",
+    "pubDate": "Sun, 11 Jun 2017 08:00:00 -0500",
+    "size": 6631968,
+    "title": "Sunday Puzzle: Bbc do you know what it stands for"
+  },
+  "https://www.npr.org/2017/06/18/533201139/sunday-puzzle-hopefully-you-paid-attention-in-anatomy-class": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/06/20170618_wesun_sunday_puzzle_hopefully_you_paid_attention_in_anatomy_class.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 390,
+    "link": "https://www.npr.org/2017/06/18/533201139/sunday-puzzle-hopefully-you-paid-attention-in-anatomy-class",
+    "pubDate": "Sun, 18 Jun 2017 08:00:00 -0500",
+    "size": 6250413,
+    "title": "Sunday Puzzle: Hopefully you paid attention in anatomy class"
+  },
+  "https://www.npr.org/2017/07/02/535224912/sunday-puzzle-follow-my-lead": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/07/20170702_wesun_sunday_puzzle_follow_my_lead.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 381,
+    "link": "https://www.npr.org/2017/07/02/535224912/sunday-puzzle-follow-my-lead",
+    "pubDate": "Sun, 02 Jul 2017 08:00:00 -0500",
+    "size": 6101961,
+    "title": "Sunday Puzzle: Follow my lead"
+  },
+  "https://www.npr.org/2017/07/09/535952970/sunday-puzzle-switch-it-up": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/07/20170709_wesun_sunday_puzzle_switch_it_up.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 364,
+    "link": "https://www.npr.org/2017/07/09/535952970/sunday-puzzle-switch-it-up",
+    "pubDate": "Sun, 09 Jul 2017 08:00:00 -0500",
+    "size": 5835081,
+    "title": "Sunday Puzzle: Switch it up"
+  },
+  "https://www.npr.org/2017/07/23/538343376/sunday-puzzle-same-sound-different-meaning": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/07/20170723_wesun_sunday_puzzle_same_sound_different_meaning.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 364,
+    "link": "https://www.npr.org/2017/07/23/538343376/sunday-puzzle-same-sound-different-meaning",
+    "pubDate": "Sun, 23 Jul 2017 08:00:00 -0500",
+    "size": 5833830,
+    "title": "Sunday Puzzle: Same sound different meaning"
+  },
+  "https://www.npr.org/2017/08/06/541834096/sunday-puzzle-a-task-of-8-cities": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/08/20170806_wesun_sunday_puzzle_a_task_of_8_cities.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 388,
+    "link": "https://www.npr.org/2017/08/06/541834096/sunday-puzzle-a-task-of-8-cities",
+    "pubDate": "Sun, 06 Aug 2017 08:00:00 -0500",
+    "size": 6209130,
+    "title": "Sunday Puzzle: A task of 8 cities"
+  },
+  "https://www.npr.org/2017/08/13/543127245/sunday-puzzle-anagrams-across-the-united-states": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/08/20170813_wesun_sunday_puzzle_anagrams_across_the_united_states.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 374,
+    "link": "https://www.npr.org/2017/08/13/543127245/sunday-puzzle-anagrams-across-the-united-states",
+    "pubDate": "Sun, 13 Aug 2017 08:00:00 -0500",
+    "size": 5984367,
+    "title": "Sunday Puzzle: Anagrams across the united states"
+  },
+  "https://www.npr.org/2017/08/20/544126301/sunday-puzzle-its-time-to-rhyme": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/08/20170820_wesun_sunday_puzzle_its_time_to_rhyme.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 366,
+    "link": "https://www.npr.org/2017/08/20/544126301/sunday-puzzle-its-time-to-rhyme",
+    "pubDate": "Sun, 20 Aug 2017 08:00:00 -0500",
+    "size": 5858433,
+    "title": "Sunday Puzzle: Its time to rhyme"
+  },
+  "https://www.npr.org/2017/08/27/545580069/sunday-puzzle-categorically-speaking": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/08/20170827_wesun_sunday_puzzle_categorically_speaking.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 373,
+    "link": "https://www.npr.org/2017/08/27/545580069/sunday-puzzle-categorically-speaking",
+    "pubDate": "Sun, 27 Aug 2017 08:00:00 -0500",
+    "size": 5972274,
+    "title": "Sunday Puzzle: Categorically speaking"
+  },
+  "https://www.npr.org/2017/09/10/549817934/sunday-puzzle-pour-yourself-a-drink-if-you-can-name-them": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/09/20170910_wesun_sunday_puzzle_pour_yourself_a_drink_if_you_can_name_them.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 354,
+    "link": "https://www.npr.org/2017/09/10/549817934/sunday-puzzle-pour-yourself-a-drink-if-you-can-name-them",
+    "pubDate": "Sun, 10 Sep 2017 08:00:00 -0500",
+    "size": 5669115,
+    "title": "Sunday Puzzle: Pour yourself a drink if you can name them"
+  },
+  "https://www.npr.org/2017/10/01/554491213/sunday-puzzle-put-these-stars-on-the-map": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/10/20171001_wesun_sunday_puzzle_put_these_stars_on_the_map.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 362,
+    "link": "https://www.npr.org/2017/10/01/554491213/sunday-puzzle-put-these-stars-on-the-map",
+    "pubDate": "Sun, 01 Oct 2017 08:00:00 -0500",
+    "size": 5800470,
+    "title": "Sunday Puzzle: Put these stars on the map"
+  },
+  "https://www.npr.org/2017/10/08/556464476/sunday-puzzle-capital-letters": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/10/20171008_wesun_sunday_puzzle_capital_letters.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 365,
+    "link": "https://www.npr.org/2017/10/08/556464476/sunday-puzzle-capital-letters",
+    "pubDate": "Sun, 08 Oct 2017 08:00:00 -0500",
+    "size": 5846340,
+    "title": "Sunday Puzzle: Capital letters"
+  },
+  "https://www.npr.org/2017/10/15/557863670/sunday-puzzle-double-down": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/10/20171015_wesun_puzzle_10-15-2017.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 388,
+    "link": "https://www.npr.org/2017/10/15/557863670/sunday-puzzle-double-down",
+    "pubDate": "Sun, 15 Oct 2017 08:00:00 -0500",
+    "size": 6217053,
+    "title": "Sunday Puzzle: Double down"
+  },
+  "https://www.npr.org/2017/10/22/559206531/sunday-puzzle-read-into-it": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/10/20171022_wesun_sunday_puzzle_read_into_it.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 371,
+    "link": "https://www.npr.org/2017/10/22/559206531/sunday-puzzle-read-into-it",
+    "pubDate": "Sun, 22 Oct 2017 08:00:00 -0500",
+    "size": 5951007,
+    "title": "Sunday Puzzle: Read into it"
+  },
+  "https://www.npr.org/2017/11/05/561980137/sunday-puzzle-whats-in-style": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/11/20171105_wesun_sunday_puzzle_whats_in_style.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 377,
+    "link": "https://www.npr.org/2017/11/05/561980137/sunday-puzzle-whats-in-style",
+    "pubDate": "Sun, 05 Nov 2017 08:00:00 -0500",
+    "size": 6043581,
+    "title": "Sunday Puzzle: Whats in style"
+  },
+  "https://www.npr.org/2017/11/12/563367879/sunday-puzzle-move-around-to-find-new-meaning": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/11/20171112_wesun_sunday_puzzle_move_around_to_find_new_meaning.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 368,
+    "link": "https://www.npr.org/2017/11/12/563367879/sunday-puzzle-move-around-to-find-new-meaning",
+    "pubDate": "Sun, 12 Nov 2017 08:00:00 -0500",
+    "size": 5900550,
+    "title": "Sunday Puzzle: Move around to find new meaning"
+  },
+  "https://www.npr.org/2017/11/19/564810487/sunday-puzzle-throw-your-hat-in-the-ring": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/11/20171119_wesun_sunday_puzzle_throw_your_hat_in_the_ring.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 339,
+    "link": "https://www.npr.org/2017/11/19/564810487/sunday-puzzle-throw-your-hat-in-the-ring",
+    "pubDate": "Sun, 19 Nov 2017 08:00:00 -0500",
+    "size": 5432676,
+    "title": "Sunday Puzzle: Throw your hat in the ring"
+  },
+  "https://www.npr.org/2017/11/26/566358276/sunday-puzzle-turn-that-fame-into-capital": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/11/20171126_wesun_sunday_puzzle_turn_that_fame_into_capital.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 382,
+    "link": "https://www.npr.org/2017/11/26/566358276/sunday-puzzle-turn-that-fame-into-capital",
+    "pubDate": "Sun, 26 Nov 2017 08:00:00 -0500",
+    "size": 6124479,
+    "title": "Sunday Puzzle: Turn that fame into capital"
+  },
+  "https://www.npr.org/2017/12/03/567605941/sunday-puzzle-the-reverse-is-also-true": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/12/20171203_wesun_sunday_puzzle_the_reverse_is_also_true.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 402,
+    "link": "https://www.npr.org/2017/12/03/567605941/sunday-puzzle-the-reverse-is-also-true",
+    "pubDate": "Sun, 03 Dec 2017 08:00:00 -0500",
+    "size": 6440565,
+    "title": "Sunday Puzzle: The reverse is also true"
+  },
+  "https://www.npr.org/2017/12/10/569152217/sunday-puzzle-food-for-thought": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/12/20171210_wesun_sunday_puzzle_food_for_thought.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 373,
+    "link": "https://www.npr.org/2017/12/10/569152217/sunday-puzzle-food-for-thought",
+    "pubDate": "Sun, 10 Dec 2017 08:00:00 -0500",
+    "size": 5975610,
+    "title": "Sunday Puzzle: Food for thought"
+  },
+  "https://www.npr.org/2017/12/17/571421849/sunday-puzzle-capital-letters": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/12/20171217_wesun_sunday_puzzle_capital_letters.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 365,
+    "link": "https://www.npr.org/2017/12/17/571421849/sunday-puzzle-capital-letters",
+    "pubDate": "Sun, 17 Dec 2017 08:00:00 -0500",
+    "size": 5851761,
+    "title": "Sunday Puzzle: Capital letters"
+  },
+  "https://www.npr.org/2017/12/31/574287856/sunday-puzzle-new-names-in-the-news": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2017/12/20171231_wesun_sunday_puzzle_new_names_in_the_news.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 365,
+    "link": "https://www.npr.org/2017/12/31/574287856/sunday-puzzle-new-names-in-the-news",
+    "pubDate": "Sun, 31 Dec 2017 08:00:00 -0500",
+    "size": 5845089,
+    "title": "Sunday Puzzle: New names in the news"
+  },
+  "https://www.npr.org/2018/01/07/575920963/sunday-puzzle-whats-the-fourth-word": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/01/20180107_wesun_sunday_puzzle_whats_the_fourth_word.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 379,
+    "link": "https://www.npr.org/2018/01/07/575920963/sunday-puzzle-whats-the-fourth-word",
+    "pubDate": "Sun, 07 Jan 2018 08:00:00 -0500",
+    "size": 6066099,
+    "title": "Sunday Puzzle: Whats the fourth word"
+  },
+  "https://www.npr.org/2018/01/21/579110492/sunday-puzzle-it-takes-two": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/01/20180121_wesun_sunday_puzzle_it_takes_two.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 380,
+    "link": "https://www.npr.org/2018/01/21/579110492/sunday-puzzle-it-takes-two",
+    "pubDate": "Sun, 21 Jan 2018 08:00:00 -0500",
+    "size": 6092787,
+    "title": "Sunday Puzzle: It takes two"
+  },
+  "https://www.npr.org/2018/01/28/581382683/sunday-puzzle-can-you-keep-up": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/01/20180128_wesun_sunday_puzzle_can_you_keep_up.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 372,
+    "link": "https://www.npr.org/2018/01/28/581382683/sunday-puzzle-can-you-keep-up",
+    "pubDate": "Sun, 28 Jan 2018 08:00:00 -0500",
+    "size": 5957679,
+    "title": "Sunday Puzzle: Can you keep up"
+  },
+  "https://www.npr.org/2018/02/04/582750978/sunday-puzzle-stuck-in-the-middle": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/02/20180204_wesun_sunday_puzzle_stuck_in_the_middle.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 371,
+    "link": "https://www.npr.org/2018/02/04/582750978/sunday-puzzle-stuck-in-the-middle",
+    "pubDate": "Sun, 04 Feb 2018 08:00:00 -0500",
+    "size": 5942250,
+    "title": "Sunday Puzzle: Stuck in the middle"
+  },
+  "https://www.npr.org/2018/02/11/584000987/sunday-puzzle-put-your-back-into-it": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/02/20180211_wesun_sunday_puzzle_put_your_back_into_it.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 372,
+    "link": "https://www.npr.org/2018/02/11/584000987/sunday-puzzle-put-your-back-into-it",
+    "pubDate": "Sun, 11 Feb 2018 08:00:00 -0500",
+    "size": 5958930,
+    "title": "Sunday Puzzle: Put your back into it"
+  },
+  "https://www.npr.org/2018/02/18/585772621/sunday-puzzle-end-rhymes": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/02/20180218_wesun_sunday_puzzle_end_rhymes.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 377,
+    "link": "https://www.npr.org/2018/02/18/585772621/sunday-puzzle-end-rhymes",
+    "pubDate": "Sun, 18 Feb 2018 08:00:00 -0500",
+    "size": 6036909,
+    "title": "Sunday Puzzle: End rhymes"
+  },
+  "https://www.npr.org/2018/02/25/588417055/sunday-puzzle-reverse-to-get-ahead": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/02/20180225_wesun_sunday_puzzle_reverse_to_get_ahead.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 371,
+    "link": "https://www.npr.org/2018/02/25/588417055/sunday-puzzle-reverse-to-get-ahead",
+    "pubDate": "Sun, 25 Feb 2018 08:00:00 -0500",
+    "size": 5938914,
+    "title": "Sunday Puzzle: Reverse to get ahead"
+  },
+  "https://www.npr.org/2018/03/11/592267545/sunday-puzzle-just-drop-it": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/03/20180311_wesun_sunday_puzzle_just_drop_it.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 378,
+    "link": "https://www.npr.org/2018/03/11/592267545/sunday-puzzle-just-drop-it",
+    "pubDate": "Sun, 11 Mar 2018 08:00:00 -0500",
+    "size": 6051921,
+    "title": "Sunday Puzzle: Just drop it"
+  },
+  "https://www.npr.org/2018/03/18/594669571/sunday-puzzle-decipher-these-phrases": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/03/20180318_wesun_sunday_puzzle_decipher_these_phrases.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 367,
+    "link": "https://www.npr.org/2018/03/18/594669571/sunday-puzzle-decipher-these-phrases",
+    "pubDate": "Sun, 18 Mar 2018 08:00:00 -0500",
+    "size": 5883870,
+    "title": "Sunday Puzzle: Decipher these phrases"
+  },
+  "https://www.npr.org/2018/03/25/596537250/sunday-puzzle-drop-and-give-me-6": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/03/20180325_wesun_sunday_puzzle_drop_and_give_me_6.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 360,
+    "link": "https://www.npr.org/2018/03/25/596537250/sunday-puzzle-drop-and-give-me-6",
+    "pubDate": "Sun, 25 Mar 2018 08:00:00 -0500",
+    "size": 5770029,
+    "title": "Sunday Puzzle: Drop and give me 6"
+  },
+  "https://www.npr.org/2018/04/08/600616562/sunday-puzzle-last-weeks-puzzle-catches-some-listeners-off-guard": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/04/20180408_wesun_puzzle_4-8-18.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 432,
+    "link": "https://www.npr.org/2018/04/08/600616562/sunday-puzzle-last-weeks-puzzle-catches-some-listeners-off-guard",
+    "pubDate": "Sun, 08 Apr 2018 08:00:00 -0500",
+    "size": 6918864,
+    "title": "Sunday Puzzle: Last weeks puzzle catches some listeners off guard"
+  },
+  "https://www.npr.org/2018/04/15/602535575/sunday-puzzle-easy-as-pie": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/04/20180415_wesun_sunday_puzzle_easy_as_pie.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 338,
+    "link": "https://www.npr.org/2018/04/15/602535575/sunday-puzzle-easy-as-pie",
+    "pubDate": "Sun, 15 Apr 2018 08:00:00 -0500",
+    "size": 5413494,
+    "title": "Sunday Puzzle: Easy as pie"
+  },
+  "https://www.npr.org/2018/04/22/604475596/sunday-puzzle-lets-play-ball": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/04/20180422_wesun_sunday_puzzle_lets_play_ball.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 349,
+    "link": "https://www.npr.org/2018/04/22/604475596/sunday-puzzle-lets-play-ball",
+    "pubDate": "Sun, 22 Apr 2018 08:00:00 -0500",
+    "size": 5597808,
+    "title": "Sunday Puzzle: Lets play ball"
+  },
+  "https://www.npr.org/2018/04/29/606172433/sunday-puzzle-the-same-but-different": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/04/20180429_wesun_sunday_puzzle_the_same_but_different.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 374,
+    "link": "https://www.npr.org/2018/04/29/606172433/sunday-puzzle-the-same-but-different",
+    "pubDate": "Sun, 29 Apr 2018 08:00:00 -0500",
+    "size": 5991456,
+    "title": "Sunday Puzzle: The same but different"
+  },
+  "https://www.npr.org/2018/05/06/607707509/sunday-puzzle-in-d-mood-for-a-game": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/05/20180506_wesun_sunday_puzzle_in_d_mood_for_a_game.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 371,
+    "link": "https://www.npr.org/2018/05/06/607707509/sunday-puzzle-in-d-mood-for-a-game",
+    "pubDate": "Sun, 06 May 2018 08:00:00 -0500",
+    "size": 5948922,
+    "title": "Sunday Puzzle: In d mood for a game"
+  },
+  "https://www.npr.org/2018/05/13/610777747/sunday-puzzle-whats-in-a-boy-s-name": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/05/20180513_wesun_puzzle_5-13-18.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 347,
+    "link": "https://www.npr.org/2018/05/13/610777747/sunday-puzzle-whats-in-a-boy-s-name",
+    "pubDate": "Sun, 13 May 2018 08:00:00 -0500",
+    "size": 5566533,
+    "title": "Sunday Puzzle: Whats in a boy s name"
+  },
+  "https://www.npr.org/2018/05/20/612119230/sunday-puzzle-not-as-advertised": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/05/20180520_wesun_sunday_puzzle_not_as_advertised.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 368,
+    "link": "https://www.npr.org/2018/05/20/612119230/sunday-puzzle-not-as-advertised",
+    "pubDate": "Sun, 20 May 2018 08:00:00 -0500",
+    "size": 5895129,
+    "title": "Sunday Puzzle: Not as advertised"
+  },
+  "https://www.npr.org/2018/05/27/614535615/sunday-puzzle-yo": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/05/20180527_wesun_sunday_puzzle_yo.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 362,
+    "link": "https://www.npr.org/2018/05/27/614535615/sunday-puzzle-yo",
+    "pubDate": "Sun, 27 May 2018 08:00:00 -0500",
+    "size": 5804223,
+    "title": "Sunday Puzzle: Yo"
+  },
+  "https://www.npr.org/2018/06/03/616080244/sunday-puzzle-its-up-to-you": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/06/20180603_wesun_sunday_puzzle_its_up_to_you.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 360,
+    "link": "https://www.npr.org/2018/06/03/616080244/sunday-puzzle-its-up-to-you",
+    "pubDate": "Sun, 03 Jun 2018 08:00:00 -0500",
+    "size": 5767110,
+    "title": "Sunday Puzzle: Its up to you"
+  },
+  "https://www.npr.org/2018/06/10/618212359/sunday-puzzle-beach-games": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/06/20180610_wesun_sunday_puzzle_beach_games.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 379,
+    "link": "https://www.npr.org/2018/06/10/618212359/sunday-puzzle-beach-games",
+    "pubDate": "Sun, 10 Jun 2018 08:00:00 -0500",
+    "size": 6076941,
+    "title": "Sunday Puzzle: Beach games"
+  },
+  "https://www.npr.org/2018/06/24/622526260/sunday-puzzle-just-so": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/06/20180624_wesun_puzzle_6-24-18.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 354,
+    "link": "https://www.npr.org/2018/06/24/622526260/sunday-puzzle-just-so",
+    "pubDate": "Sun, 24 Jun 2018 08:00:00 -0500",
+    "size": 5676204,
+    "title": "Sunday Puzzle: Just so"
+  },
+  "https://www.npr.org/2018/07/01/625079060/sunday-puzzle-the-other-a-i": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/07/20180701_wesun_puzzle_7-1-18.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 313,
+    "link": "https://www.npr.org/2018/07/01/625079060/sunday-puzzle-the-other-a-i",
+    "pubDate": "Sun, 01 Jul 2018 08:00:00 -0500",
+    "size": 5020263,
+    "title": "Sunday Puzzle: The other a i"
+  },
+  "https://www.npr.org/2018/07/08/626992499/sunday-puzzle-hot-hot-hot": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/07/20180708_wesun_sunday_puzzle_hot_hot_hot.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 381,
+    "link": "https://www.npr.org/2018/07/08/626992499/sunday-puzzle-hot-hot-hot",
+    "pubDate": "Sun, 08 Jul 2018 08:00:00 -0500",
+    "size": 6097791,
+    "title": "Sunday Puzzle: Hot hot hot"
+  },
+  "https://www.npr.org/2018/07/22/630812232/sunday-puzzle-part-human": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/07/20180722_wesun_sunday_puzzle_part_human.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 351,
+    "link": "https://www.npr.org/2018/07/22/630812232/sunday-puzzle-part-human",
+    "pubDate": "Sun, 22 Jul 2018 08:00:00 -0500",
+    "size": 5627832,
+    "title": "Sunday Puzzle: Part human"
+  },
+  "https://www.npr.org/2018/07/29/633463312/sunday-puzzle-vowel-play": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/07/20180729_wesun_sunday_puzzle_vowel_play.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 370,
+    "link": "https://www.npr.org/2018/07/29/633463312/sunday-puzzle-vowel-play",
+    "pubDate": "Sun, 29 Jul 2018 08:00:00 -0500",
+    "size": 5925987,
+    "title": "Sunday Puzzle: Vowel play"
+  },
+  "https://www.npr.org/2018/08/05/635670167/sunday-puzzle-the-missing-link": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/08/20180805_wesun_sunday_puzzle_the_missing_link.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 398,
+    "link": "https://www.npr.org/2018/08/05/635670167/sunday-puzzle-the-missing-link",
+    "pubDate": "Sun, 05 Aug 2018 08:00:00 -0500",
+    "size": 6370509,
+    "title": "Sunday Puzzle: The missing link"
+  },
+  "https://www.npr.org/2018/08/12/637904262/sunday-puzzle-4-of-a-kind": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/08/20180812_wesun_sunday_puzzle_4_of_a_kind.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 403,
+    "link": "https://www.npr.org/2018/08/12/637904262/sunday-puzzle-4-of-a-kind",
+    "pubDate": "Sun, 12 Aug 2018 08:00:00 -0500",
+    "size": 6461415,
+    "title": "Sunday Puzzle: 4 of a kind"
+  },
+  "https://www.npr.org/2018/08/19/639630568/sunday-puzzle-challenge-shmallenge": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/08/20180819_wesun_sunday_puzzle_challenge_shmallenge.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 351,
+    "link": "https://www.npr.org/2018/08/19/639630568/sunday-puzzle-challenge-shmallenge",
+    "pubDate": "Sun, 19 Aug 2018 08:00:00 -0500",
+    "size": 5622828,
+    "title": "Sunday Puzzle: Challenge shmallenge"
+  },
+  "https://www.npr.org/2018/09/09/645682298/sunday-puzzle-third-rhymes-the-charm": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/09/20180909_wesun_sunday_puzzle_third_rhymes_the_charm.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 356,
+    "link": "https://www.npr.org/2018/09/09/645682298/sunday-puzzle-third-rhymes-the-charm",
+    "pubDate": "Sun, 09 Sep 2018 08:00:00 -0500",
+    "size": 5711232,
+    "title": "Sunday Puzzle: Third rhymes the charm"
+  },
+  "https://www.npr.org/2018/09/16/648317623/sunday-puzzle-tba": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/09/20180916_wesun_sunday_puzzle_tba.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 343,
+    "link": "https://www.npr.org/2018/09/16/648317623/sunday-puzzle-tba",
+    "pubDate": "Sun, 16 Sep 2018 08:00:00 -0500",
+    "size": 5499396,
+    "title": "Sunday Puzzle: Tba"
+  },
+  "https://www.npr.org/2018/09/23/650425268/sunday-puzzle-make-me-a-star": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/09/20180923_wesun_sunday_puzzle_make_me_a_star.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 345,
+    "link": "https://www.npr.org/2018/09/23/650425268/sunday-puzzle-make-me-a-star",
+    "pubDate": "Sun, 23 Sep 2018 08:00:00 -0500",
+    "size": 5533590,
+    "title": "Sunday Puzzle: Make me a star"
+  },
+  "https://www.npr.org/2018/09/30/652207955/sunday-puzzle-from-left-to-right-and-hiding-in-sight": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/09/20180930_wesun_sunday_puzzle_from_left_to_right_and_hiding_in_sight.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 363,
+    "link": "https://www.npr.org/2018/09/30/652207955/sunday-puzzle-from-left-to-right-and-hiding-in-sight",
+    "pubDate": "Sun, 30 Sep 2018 08:00:00 -0500",
+    "size": 5818401,
+    "title": "Sunday Puzzle: From left to right and hiding in sight"
+  },
+  "https://www.npr.org/2018/10/14/657222813/sunday-puzzle-cal-it-like-it-is": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/10/20181014_wesun_sunday_puzzle_cal_it_like_it_is.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 299,
+    "link": "https://www.npr.org/2018/10/14/657222813/sunday-puzzle-cal-it-like-it-is",
+    "pubDate": "Sun, 14 Oct 2018 08:00:00 -0500",
+    "size": 4796751,
+    "title": "Sunday Puzzle: Cal it like it is"
+  },
+  "https://www.npr.org/2018/10/21/659245659/sunday-puzzle-find-the-missing-link": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/10/20181021_wesun_sunday_puzzle_find_the_missing_link.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 339,
+    "link": "https://www.npr.org/2018/10/21/659245659/sunday-puzzle-find-the-missing-link",
+    "pubDate": "Sun, 21 Oct 2018 08:00:00 -0500",
+    "size": 5437680,
+    "title": "Sunday Puzzle: Find the missing link"
+  },
+  "https://www.npr.org/2018/11/04/663572384/sunday-puzzle-can-you-convert-these-euros": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/11/20181104_wesun_sunday_puzzle_can_you_convert_these_euros.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 373,
+    "link": "https://www.npr.org/2018/11/04/663572384/sunday-puzzle-can-you-convert-these-euros",
+    "pubDate": "Sun, 04 Nov 2018 08:00:00 -0500",
+    "size": 5981448,
+    "title": "Sunday Puzzle: Can you convert these euros"
+  },
+  "https://www.npr.org/2018/11/11/666376065/sunday-puzzle-lets-get-phonetical": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/11/20181111_wesun_sunday_puzzle_lets_get_phonetical.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 378,
+    "link": "https://www.npr.org/2018/11/11/666376065/sunday-puzzle-lets-get-phonetical",
+    "pubDate": "Sun, 11 Nov 2018 08:00:00 -0500",
+    "size": 6051921,
+    "title": "Sunday Puzzle: Lets get phonetical"
+  },
+  "https://www.npr.org/2018/12/02/672656517/sunday-puzzle-2-words": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/12/20181202_wesun_sunday_puzzle_2_words.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 351,
+    "link": "https://www.npr.org/2018/12/02/672656517/sunday-puzzle-2-words",
+    "pubDate": "Sun, 02 Dec 2018 08:00:00 -0500",
+    "size": 5624913,
+    "title": "Sunday Puzzle: 2 words"
+  },
+  "https://www.npr.org/2018/12/16/677102109/sunday-puzzle-silence-is-golden": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/12/20181216_wesun_sunday_puzzle_silence_is_golden.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 386,
+    "link": "https://www.npr.org/2018/12/16/677102109/sunday-puzzle-silence-is-golden",
+    "pubDate": "Sun, 16 Dec 2018 08:00:00 -0500",
+    "size": 6187446,
+    "title": "Sunday Puzzle: Silence is golden"
+  },
+  "https://www.npr.org/2018/12/23/679553247/sunday-puzzle-take-2": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2018/12/20181223_wesun_sunday_puzzle_take_2.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 315,
+    "link": "https://www.npr.org/2018/12/23/679553247/sunday-puzzle-take-2",
+    "pubDate": "Sun, 23 Dec 2018 08:00:00 -0500",
+    "size": 5046117,
+    "title": "Sunday Puzzle: Take 2"
+  },
+  "https://www.npr.org/2019/01/06/682575357/sunday-puzzle-stuck-in-the-middle": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/01/20190106_wesun_sunday_puzzle_stuck_in_the_middle.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 346,
+    "link": "https://www.npr.org/2019/01/06/682575357/sunday-puzzle-stuck-in-the-middle",
+    "pubDate": "Sun, 06 Jan 2019 08:00:00 -0500",
+    "size": 5541096,
+    "title": "Sunday Puzzle: Stuck in the middle"
+  },
+  "https://www.npr.org/2019/01/20/686968039/sunday-puzzle-youre-halfway-there": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/01/20190120_wesun_sunday_puzzle_youre_halfway_there.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 347,
+    "link": "https://www.npr.org/2019/01/20/686968039/sunday-puzzle-youre-halfway-there",
+    "pubDate": "Sun, 20 Jan 2019 08:00:00 -0500",
+    "size": 5560695,
+    "title": "Sunday Puzzle: Youre halfway there"
+  },
+  "https://www.npr.org/2019/01/27/688759364/sunday-puzzle-slogan-scramble": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/01/20190127_wesun_sunday_puzzle_slogan_scramble.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 382,
+    "link": "https://www.npr.org/2019/01/27/688759364/sunday-puzzle-slogan-scramble",
+    "pubDate": "Sun, 27 Jan 2019 08:00:00 -0500",
+    "size": 6121977,
+    "title": "Sunday Puzzle: Slogan scramble"
+  },
+  "https://www.npr.org/2019/02/03/691014731/sunday-puzzle-in-the-no": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/02/20190203_wesun_sunday_puzzle_in_the_no.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 354,
+    "link": "https://www.npr.org/2019/02/03/691014731/sunday-puzzle-in-the-no",
+    "pubDate": "Sun, 03 Feb 2019 08:00:00 -0500",
+    "size": 5677455,
+    "title": "Sunday Puzzle: In the no"
+  },
+  "https://www.npr.org/2019/02/10/692431826/sunday-puzzle-3rd-o": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/02/20190210_wesun_sunday_puzzle_3rd_o.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 374,
+    "link": "https://www.npr.org/2019/02/10/692431826/sunday-puzzle-3rd-o",
+    "pubDate": "Sun, 10 Feb 2019 08:00:00 -0500",
+    "size": 5996460,
+    "title": "Sunday Puzzle: 3rd o"
+  },
+  "https://www.npr.org/2019/02/17/695483109/sunday-puzzle-name-that-president": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/02/20190217_wesun_sunday_puzzle_name_that_president.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 355,
+    "link": "https://www.npr.org/2019/02/17/695483109/sunday-puzzle-name-that-president",
+    "pubDate": "Sun, 17 Feb 2019 08:00:00 -0500",
+    "size": 5683710,
+    "title": "Sunday Puzzle: Name that president"
+  },
+  "https://www.npr.org/2019/02/24/696983863/sunday-puzzle-oscars-night": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/02/20190224_wesun_sunday_puzzle_oscars_night.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 368,
+    "link": "https://www.npr.org/2019/02/24/696983863/sunday-puzzle-oscars-night",
+    "pubDate": "Sun, 24 Feb 2019 08:00:00 -0500",
+    "size": 5893461,
+    "title": "Sunday Puzzle: Oscars night"
+  },
+  "https://www.npr.org/2019/03/10/701952153/sunday-puzzle-solve-this-case": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/03/20190310_wesun_sunday_puzzle_solve_this_case.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 381,
+    "link": "https://www.npr.org/2019/03/10/701952153/sunday-puzzle-solve-this-case",
+    "pubDate": "Sun, 10 Mar 2019 08:00:00 -0500",
+    "size": 6104880,
+    "title": "Sunday Puzzle: Solve this case"
+  },
+  "https://www.npr.org/2019/03/31/708443217/sunday-puzzle-shuffle-a-couple-letters-for-this-category-challenge": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/03/20190331_wesun_sunday_puzzle_shuffle_a_couple_letters_for_this_category_challenge.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 328,
+    "link": "https://www.npr.org/2019/03/31/708443217/sunday-puzzle-shuffle-a-couple-letters-for-this-category-challenge",
+    "pubDate": "Sun, 31 Mar 2019 08:00:00 -0500",
+    "size": 5248779,
+    "title": "Sunday Puzzle: Shuffle a couple letters for this category challenge"
+  },
+  "https://www.npr.org/2019/04/07/710382971/sunday-puzzle-name-that-country": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/04/20190407_wesun_sunday_puzzle_name_that_country.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 348,
+    "link": "https://www.npr.org/2019/04/07/710382971/sunday-puzzle-name-that-country",
+    "pubDate": "Sun, 07 Apr 2019 08:00:00 -0500",
+    "size": 5571120,
+    "title": "Sunday Puzzle: Name that country"
+  },
+  "https://www.npr.org/2019/04/14/712366197/sunday-puzzle-a-piece-of-cake": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/04/20190414_wesun_sunday_puzzle_a_piece_of_cake.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 347,
+    "link": "https://www.npr.org/2019/04/14/712366197/sunday-puzzle-a-piece-of-cake",
+    "pubDate": "Sun, 14 Apr 2019 08:00:00 -0500",
+    "size": 5554440,
+    "title": "Sunday Puzzle: A piece of cake"
+  },
+  "https://www.npr.org/2019/04/21/715611714/sunday-puzzle-city-sounds": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/04/20190421_wesun_sunday_puzzle_city_sounds.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 368,
+    "link": "https://www.npr.org/2019/04/21/715611714/sunday-puzzle-city-sounds",
+    "pubDate": "Sun, 21 Apr 2019 08:00:00 -0500",
+    "size": 5888040,
+    "title": "Sunday Puzzle: City sounds"
+  },
+  "https://www.npr.org/2019/04/28/717915342/sunday-puzzle-fame-game": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/04/20190428_wesun_sunday_puzzle_fame_game.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 379,
+    "link": "https://www.npr.org/2019/04/28/717915342/sunday-puzzle-fame-game",
+    "pubDate": "Sun, 28 Apr 2019 08:00:00 -0500",
+    "size": 6075690,
+    "title": "Sunday Puzzle: Fame game"
+  },
+  "https://www.npr.org/2019/05/19/724697693/sunday-puzzle-play-the-long-vowel-game": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/05/20190519_wesun_sunday_puzzle_play_the_long_vowel_game.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 361,
+    "link": "https://www.npr.org/2019/05/19/724697693/sunday-puzzle-play-the-long-vowel-game",
+    "pubDate": "Sun, 19 May 2019 08:00:00 -0500",
+    "size": 5776284,
+    "title": "Sunday Puzzle: Play the long vowel game"
+  },
+  "https://www.npr.org/2019/05/26/727027676/sunday-puzzle-left-to-right": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/05/20190526_wesun_sunday_puzzle_left_to_right.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 348,
+    "link": "https://www.npr.org/2019/05/26/727027676/sunday-puzzle-left-to-right",
+    "pubDate": "Sun, 26 May 2019 08:00:00 -0500",
+    "size": 5569452,
+    "title": "Sunday Puzzle: Left to right"
+  },
+  "https://www.npr.org/2019/06/09/730824490/sunday-puzzle-lost-arts": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/06/20190609_wesun_sunday_puzzle_lost_arts.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 357,
+    "link": "https://www.npr.org/2019/06/09/730824490/sunday-puzzle-lost-arts",
+    "pubDate": "Sun, 09 Jun 2019 08:00:00 -0500",
+    "size": 5720406,
+    "title": "Sunday Puzzle: Lost arts"
+  },
+  "https://www.npr.org/2019/06/16/733093434/sunday-puzzle-doh": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/06/20190616_wesun_sunday_puzzle_doh.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 346,
+    "link": "https://www.npr.org/2019/06/16/733093434/sunday-puzzle-doh",
+    "pubDate": "Sun, 16 Jun 2019 08:00:00 -0500",
+    "size": 5542347,
+    "title": "Sunday Puzzle: Doh"
+  },
+  "https://www.npr.org/2019/06/23/735157288/sunday-puzzle-cut-from-the-same-cloth": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/06/20190623_wesun_sunday_puzzle_cut_from_the_same_cloth.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 352,
+    "link": "https://www.npr.org/2019/06/23/735157288/sunday-puzzle-cut-from-the-same-cloth",
+    "pubDate": "Sun, 23 Jun 2019 08:00:00 -0500",
+    "size": 5636172,
+    "title": "Sunday Puzzle: Cut from the same cloth"
+  },
+  "https://www.npr.org/2019/06/30/737361007/sunday-puzzle-true-or-false": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/06/20190630_wesun_sunday_puzzle_true_or_false.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 353,
+    "link": "https://www.npr.org/2019/06/30/737361007/sunday-puzzle-true-or-false",
+    "pubDate": "Sun, 30 Jun 2019 08:00:00 -0500",
+    "size": 5658273,
+    "title": "Sunday Puzzle: True or false"
+  },
+  "https://www.npr.org/2019/07/14/741543390/sunday-puzzle-lucky-number-7": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/07/20190714_wesun_sunday_puzzle_lucky_number_7.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 360,
+    "link": "https://www.npr.org/2019/07/14/741543390/sunday-puzzle-lucky-number-7",
+    "pubDate": "Sun, 14 Jul 2019 08:00:00 -0500",
+    "size": 5762940,
+    "title": "Sunday Puzzle: Lucky number 7"
+  },
+  "https://www.npr.org/2019/07/21/743840248/sunday-puzzle-rhyme-time": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/07/20190721_wesun_sunday_puzzle_rhyme_time.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 360,
+    "link": "https://www.npr.org/2019/07/21/743840248/sunday-puzzle-rhyme-time",
+    "pubDate": "Sun, 21 Jul 2019 08:00:00 -0500",
+    "size": 5764191,
+    "title": "Sunday Puzzle: Rhyme time"
+  },
+  "https://www.npr.org/2019/07/28/745971618/sunday-puzzle-high-cs": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/07/20190728_wesun_sunday_puzzle_high_cs.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 352,
+    "link": "https://www.npr.org/2019/07/28/745971618/sunday-puzzle-high-cs",
+    "pubDate": "Sun, 28 Jul 2019 08:00:00 -0500",
+    "size": 5635338,
+    "title": "Sunday Puzzle: High cs"
+  },
+  "https://www.npr.org/2019/08/11/750176148/sunday-puzzle-cut-and-paste": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/08/20190811_wesun_sunday_puzzle_cut_and_paste.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 336,
+    "link": "https://www.npr.org/2019/08/11/750176148/sunday-puzzle-cut-and-paste",
+    "pubDate": "Sun, 11 Aug 2019 08:00:00 -0500",
+    "size": 5377215,
+    "title": "Sunday Puzzle: Cut and paste"
+  },
+  "https://www.npr.org/2019/08/18/752091803/sunday-puzzle-the-name-of-the-game": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/08/20190818_wesun_sunday_puzzle_the_name_of_the_game.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 341,
+    "link": "https://www.npr.org/2019/08/18/752091803/sunday-puzzle-the-name-of-the-game",
+    "pubDate": "Sun, 18 Aug 2019 08:00:00 -0500",
+    "size": 5471457,
+    "title": "Sunday Puzzle: The name of the game"
+  },
+  "https://www.npr.org/2019/09/01/756361170/sunday-puzzle-pardon-my-french": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/09/20190901_wesun_sunday_puzzle_pardon_my_french.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 347,
+    "link": "https://www.npr.org/2019/09/01/756361170/sunday-puzzle-pardon-my-french",
+    "pubDate": "Sun, 01 Sep 2019 08:00:00 -0500",
+    "size": 5567784,
+    "title": "Sunday Puzzle: Pardon my french"
+  },
+  "https://www.npr.org/2019/09/15/760912776/sunday-puzzle-its-game-day": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/09/20190915_wesun_sunday_puzzle_its_game_day.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 345,
+    "link": "https://www.npr.org/2019/09/15/760912776/sunday-puzzle-its-game-day",
+    "pubDate": "Sun, 15 Sep 2019 08:00:00 -0500",
+    "size": 5526501,
+    "title": "Sunday Puzzle: Its game day"
+  },
+  "https://www.npr.org/2019/10/06/767281654/sunday-puzzle-5-to-7": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/10/20191006_wesun_sunday_puzzle_5_to_7.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 362,
+    "link": "https://www.npr.org/2019/10/06/767281654/sunday-puzzle-5-to-7",
+    "pubDate": "Sun, 06 Oct 2019 08:00:00 -0500",
+    "size": 5804223,
+    "title": "Sunday Puzzle: 5 to 7"
+  },
+  "https://www.npr.org/2019/10/20/771606183/sunday-puzzle-hotel-room-essentials": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/10/20191020_wesun_sunday_puzzle_hotel_room_essentials.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 365,
+    "link": "https://www.npr.org/2019/10/20/771606183/sunday-puzzle-hotel-room-essentials",
+    "pubDate": "Sun, 20 Oct 2019 08:00:00 -0500",
+    "size": 5849676,
+    "title": "Sunday Puzzle: Hotel room essentials"
+  },
+  "https://www.npr.org/2019/10/27/773786791/sunday-puzzle-the-3-bs": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/10/20191027_wesun_sunday_puzzle_the_3_bs.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 349,
+    "link": "https://www.npr.org/2019/10/27/773786791/sunday-puzzle-the-3-bs",
+    "pubDate": "Sun, 27 Oct 2019 08:00:00 -0500",
+    "size": 5598225,
+    "title": "Sunday Puzzle: The 3 bs"
+  },
+  "https://www.npr.org/2019/11/03/775599371/sunday-puzzle-cocoa": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/11/20191103_wesun_sunday_puzzle_cocoa.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 351,
+    "link": "https://www.npr.org/2019/11/03/775599371/sunday-puzzle-cocoa",
+    "pubDate": "Sun, 03 Nov 2019 08:00:00 -0500",
+    "size": 5626998,
+    "title": "Sunday Puzzle: Cocoa"
+  },
+  "https://www.npr.org/2019/12/15/788095459/sunday-puzzle-the-odd-word-out": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/12/20191215_wesun_sunday_puzzle_the_odd_word_out.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 356,
+    "link": "https://www.npr.org/2019/12/15/788095459/sunday-puzzle-the-odd-word-out",
+    "pubDate": "Sun, 15 Dec 2019 08:00:00 -0500",
+    "size": 5698722,
+    "title": "Sunday Puzzle: The odd word out"
+  },
+  "https://www.npr.org/2019/12/22/790467146/sunday-puzzle-not-like-the-others": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/12/20191222_wesun_sunday_puzzle_not_like_the_others.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 351,
+    "link": "https://www.npr.org/2019/12/22/790467146/sunday-puzzle-not-like-the-others",
+    "pubDate": "Sun, 22 Dec 2019 08:00:00 -0500",
+    "size": 5629083,
+    "title": "Sunday Puzzle: Not like the others"
+  },
+  "https://www.npr.org/2019/12/29/792026219/sunday-puzzle-names-in-this-years-news": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2019/12/20191229_wesun_sunday_puzzle_names_in_this_years_news.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 361,
+    "link": "https://www.npr.org/2019/12/29/792026219/sunday-puzzle-names-in-this-years-news",
+    "pubDate": "Sun, 29 Dec 2019 08:00:00 -0500",
+    "size": 5789628,
+    "title": "Sunday Puzzle: Names in this years news"
+  },
+  "https://www.npr.org/2020/01/05/793636506/sunday-puzzle-supermarket-wordplay": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/01/20200105_wesun_sunday_puzzle_supermarket_wordplay.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 340,
+    "link": "https://www.npr.org/2020/01/05/793636506/sunday-puzzle-supermarket-wordplay",
+    "pubDate": "Sun, 05 Jan 2020 08:00:00 -0500",
+    "size": 5451858,
+    "title": "Sunday Puzzle: Supermarket wordplay"
+  },
+  "https://www.npr.org/2020/01/12/795520308/sunday-puzzle-short-as": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/01/20200112_wesun_sunday_puzzle_short_as.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 346,
+    "link": "https://www.npr.org/2020/01/12/795520308/sunday-puzzle-short-as",
+    "pubDate": "Sun, 12 Jan 2020 08:00:00 -0500",
+    "size": 5549019,
+    "title": "Sunday Puzzle: Short as"
+  },
+  "https://www.npr.org/2020/01/26/799536775/sunday-puzzle-tepees": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/01/20200126_wesun_sunday_puzzle_tepees.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 339,
+    "link": "https://www.npr.org/2020/01/26/799536775/sunday-puzzle-tepees",
+    "pubDate": "Sun, 26 Jan 2020 08:00:00 -0500",
+    "size": 5435178,
+    "title": "Sunday Puzzle: Tepees"
+  },
+  "https://www.npr.org/2020/02/02/801876739/sunday-puzzle-missing-doubles": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/02/20200202_wesun_sunday_puzzle_missing_doubles.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 376,
+    "link": "https://www.npr.org/2020/02/02/801876739/sunday-puzzle-missing-doubles",
+    "pubDate": "Sun, 02 Feb 2020 08:00:00 -0500",
+    "size": 6022731,
+    "title": "Sunday Puzzle: Missing doubles"
+  },
+  "https://www.npr.org/2020/02/09/804104654/sunday-puzzle-oscar-winners": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/02/20200209_wesun_sunday_puzzle_oscar_winners.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 357,
+    "link": "https://www.npr.org/2020/02/09/804104654/sunday-puzzle-oscar-winners",
+    "pubDate": "Sun, 09 Feb 2020 08:00:00 -0500",
+    "size": 5727078,
+    "title": "Sunday Puzzle: Oscar winners"
+  },
+  "https://www.npr.org/2020/03/01/810735273/sunday-puzzle-drop-the-go": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/03/20200301_wesun_sunday_puzzle_drop_the_go.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 337,
+    "link": "https://www.npr.org/2020/03/01/810735273/sunday-puzzle-drop-the-go",
+    "pubDate": "Sun, 01 Mar 2020 08:00:00 -0500",
+    "size": 5401818,
+    "title": "Sunday Puzzle: Drop the go"
+  },
+  "https://www.npr.org/2020/03/29/823130995/sunday-puzzle-silent-anagrams": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/03/20200329_wesun_sunday_puzzle_silent_anagrams.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 301,
+    "link": "https://www.npr.org/2020/03/29/823130995/sunday-puzzle-silent-anagrams",
+    "pubDate": "Sun, 29 Mar 2020 08:00:00 -0500",
+    "size": 4823439,
+    "title": "Sunday Puzzle: Silent anagrams"
+  },
+  "https://www.npr.org/2020/04/12/832447389/sunday-puzzle-easter-ladder": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/04/20200412_wesun_sunday_puzzle_easter_ladder.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 294,
+    "link": "https://www.npr.org/2020/04/12/832447389/sunday-puzzle-easter-ladder",
+    "pubDate": "Sun, 12 Apr 2020 08:00:00 -0500",
+    "size": 4705011,
+    "title": "Sunday Puzzle: Easter ladder"
+  },
+  "https://www.npr.org/2020/04/19/837909831/sunday-puzzle-all-about-u": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/04/20200419_wesun_sunday_puzzle_all_about_u.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 366,
+    "link": "https://www.npr.org/2020/04/19/837909831/sunday-puzzle-all-about-u",
+    "pubDate": "Sun, 19 Apr 2020 08:00:00 -0500",
+    "size": 5861352,
+    "title": "Sunday Puzzle: All about u"
+  },
+  "https://www.npr.org/2020/04/26/845021018/sunday-puzzle-can-you-guess-the-homophone": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/04/20200426_wesun_sunday_puzzle_can_you_guess_the_homophone.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 353,
+    "link": "https://www.npr.org/2020/04/26/845021018/sunday-puzzle-can-you-guess-the-homophone",
+    "pubDate": "Sun, 26 Apr 2020 08:00:00 -0500",
+    "size": 5663694,
+    "title": "Sunday Puzzle: Can you guess the homophone"
+  },
+  "https://www.npr.org/2020/05/10/852799274/sunday-puzzle-mothers-day-wordplay": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/05/20200510_wesun_sunday_puzzle_mothers_day_wordplay.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 351,
+    "link": "https://www.npr.org/2020/05/10/852799274/sunday-puzzle-mothers-day-wordplay",
+    "pubDate": "Sun, 10 May 2020 08:00:00 -0500",
+    "size": 5629083,
+    "title": "Sunday Puzzle: Mothers day wordplay"
+  },
+  "https://www.npr.org/2020/05/24/861562947/sunday-puzzle-categories-of-categories": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/05/20200524_wesun_sunday_puzzle_categories_of_categories.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 344,
+    "link": "https://www.npr.org/2020/05/24/861562947/sunday-puzzle-categories-of-categories",
+    "pubDate": "Sun, 24 May 2020 08:00:00 -0500",
+    "size": 5504400,
+    "title": "Sunday Puzzle: Categories of categories"
+  },
+  "https://www.npr.org/2020/05/31/865351458/sunday-puzzle-anagram-all-the-way": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/05/20200531_wesun_sunday_puzzle_anagram_all_the_way.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 332,
+    "link": "https://www.npr.org/2020/05/31/865351458/sunday-puzzle-anagram-all-the-way",
+    "pubDate": "Sun, 31 May 2020 08:00:00 -0500",
+    "size": 5315499,
+    "title": "Sunday Puzzle: Anagram all the way"
+  },
+  "https://www.npr.org/2020/06/14/876570406/sunday-puzzle-replacement-ids": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/06/20200614_wesun_sunday_puzzle_replacement_ids.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 349,
+    "link": "https://www.npr.org/2020/06/14/876570406/sunday-puzzle-replacement-ids",
+    "pubDate": "Sun, 14 Jun 2020 08:00:00 -0500",
+    "size": 5591136,
+    "title": "Sunday Puzzle: Replacement ids"
+  },
+  "https://www.npr.org/2020/06/21/881226297/sunday-puzzle-new-start": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/06/20200621_wesun_sunday_puzzle_new_start.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 358,
+    "link": "https://www.npr.org/2020/06/21/881226297/sunday-puzzle-new-start",
+    "pubDate": "Sun, 21 Jun 2020 08:00:00 -0500",
+    "size": 5740005,
+    "title": "Sunday Puzzle: New start"
+  },
+  "https://www.npr.org/2020/06/28/884245289/sunday-puzzle-starting-a-new-phrase": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/06/20200628_wesun_sunday_puzzle_starting_a_new_phrase.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 353,
+    "link": "https://www.npr.org/2020/06/28/884245289/sunday-puzzle-starting-a-new-phrase",
+    "pubDate": "Sun, 28 Jun 2020 08:00:00 -0500",
+    "size": 5657022,
+    "title": "Sunday Puzzle: Starting a new phrase"
+  },
+  "https://www.npr.org/2020/08/02/898127596/sunday-puzzle-capital-scramble": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/08/20200802_wesun_sunday_puzzle_capital_scramble.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 341,
+    "link": "https://www.npr.org/2020/08/02/898127596/sunday-puzzle-capital-scramble",
+    "pubDate": "Sun, 02 Aug 2020 08:00:00 -0500",
+    "size": 5471040,
+    "title": "Sunday Puzzle: Capital scramble"
+  },
+  "https://www.npr.org/2020/08/09/900450455/sunday-puzzle-famous-names": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/08/20200809_wesun_sunday_puzzle_famous_names.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 358,
+    "link": "https://www.npr.org/2020/08/09/900450455/sunday-puzzle-famous-names",
+    "pubDate": "Sun, 09 Aug 2020 08:00:00 -0500",
+    "size": 5736669,
+    "title": "Sunday Puzzle: Famous names"
+  },
+  "https://www.npr.org/2020/08/16/902845585/sunday-puzzle-city-shuffle": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/08/20200816_wesun_sunday_puzzle_city_shuffle.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 330,
+    "link": "https://www.npr.org/2020/08/16/902845585/sunday-puzzle-city-shuffle",
+    "pubDate": "Sun, 16 Aug 2020 08:00:00 -0500",
+    "size": 5286726,
+    "title": "Sunday Puzzle: City shuffle"
+  },
+  "https://www.npr.org/2020/08/23/905057090/sunday-puzzle-low-and-inside": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/08/20200823_wesun_sunday_puzzle_low_and_inside.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 311,
+    "link": "https://www.npr.org/2020/08/23/905057090/sunday-puzzle-low-and-inside",
+    "pubDate": "Sun, 23 Aug 2020 08:00:00 -0500",
+    "size": 4976061,
+    "title": "Sunday Puzzle: Low and inside"
+  },
+  "https://www.npr.org/2020/09/13/912278787/sunday-puzzle-dont-delete": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/09/20200913_wesun_sunday_puzzle_dont_delete.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 348,
+    "link": "https://www.npr.org/2020/09/13/912278787/sunday-puzzle-dont-delete",
+    "pubDate": "Sun, 13 Sep 2020 08:00:00 -0500",
+    "size": 5573205,
+    "title": "Sunday Puzzle: Dont delete"
+  },
+  "https://www.npr.org/2020/09/20/914780282/sunday-puzzle-accept-some-substitutes": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/09/20200920_wesun_sunday_puzzle_accept_some_substitutes.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 398,
+    "link": "https://www.npr.org/2020/09/20/914780282/sunday-puzzle-accept-some-substitutes",
+    "pubDate": "Sun, 20 Sep 2020 08:00:00 -0500",
+    "size": 6379683,
+    "title": "Sunday Puzzle: Accept some substitutes"
+  },
+  "https://www.npr.org/2020/09/27/917424844/sunday-puzzle-state-capitals": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/09/20200927_wesun_puzzle_9-27-20.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 353,
+    "link": "https://www.npr.org/2020/09/27/917424844/sunday-puzzle-state-capitals",
+    "pubDate": "Sun, 27 Sep 2020 08:00:00 -0500",
+    "size": 5662443,
+    "title": "Sunday Puzzle: State capitals"
+  },
+  "https://www.npr.org/2020/10/04/919692327/sunday-puzzle-game-of-words": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/10/20201004_wesun_sunday_puzzle_game_of_words.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 365,
+    "link": "https://www.npr.org/2020/10/04/919692327/sunday-puzzle-game-of-words",
+    "pubDate": "Sun, 04 Oct 2020 08:00:00 -0500",
+    "size": 5841336,
+    "title": "Sunday Puzzle: Game of words"
+  },
+  "https://www.npr.org/2020/10/11/922633690/sunday-puzzle-pr-problems": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/10/20201011_wesun_sunday_puzzle_pr_problems.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 313,
+    "link": "https://www.npr.org/2020/10/11/922633690/sunday-puzzle-pr-problems",
+    "pubDate": "Sun, 11 Oct 2020 08:00:00 -0500",
+    "size": 5013591,
+    "title": "Sunday Puzzle: Pr problems"
+  },
+  "https://www.npr.org/2020/10/25/927438246/sunday-puzzle-spanish-to-english": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/10/20201025_wesun_sunday_puzzle_spanish_to_english.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 352,
+    "link": "https://www.npr.org/2020/10/25/927438246/sunday-puzzle-spanish-to-english",
+    "pubDate": "Sun, 25 Oct 2020 08:00:00 -0500",
+    "size": 5638674,
+    "title": "Sunday Puzzle: Spanish to english"
+  },
+  "https://www.npr.org/2020/11/01/929855461/sunday-puzzle-rhyme-city": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/11/20201101_wesun_sunday_puzzle_rhyme_city.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 284,
+    "link": "https://www.npr.org/2020/11/01/929855461/sunday-puzzle-rhyme-city",
+    "pubDate": "Sun, 01 Nov 2020 08:00:00 -0500",
+    "size": 4556142,
+    "title": "Sunday Puzzle: Rhyme city"
+  },
+  "https://www.npr.org/2020/12/06/943506924/sunday-puzzle-three-words-one-proverb": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2020/12/20201206_wesun_sunday_puzzle_three_words_one_proverb.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 361,
+    "link": "https://www.npr.org/2020/12/06/943506924/sunday-puzzle-three-words-one-proverb",
+    "pubDate": "Sun, 06 Dec 2020 08:00:00 -0500",
+    "size": 5790045,
+    "title": "Sunday Puzzle: Three words one proverb"
+  },
+  "https://www.npr.org/2021/01/03/952835449/sunday-puzzle-new-names-in-2020": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/01/20210103_wesun_sunday_puzzle_new_names_in_2020.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 351,
+    "link": "https://www.npr.org/2021/01/03/952835449/sunday-puzzle-new-names-in-2020",
+    "pubDate": "Sun, 03 Jan 2021 08:00:00 -0500",
+    "size": 5629955,
+    "title": "Sunday Puzzle: New names in 2020"
+  },
+  "https://www.npr.org/2021/01/17/957639050/sunday-puzzle-switch-the-vowel": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/01/20210117_wesun_sunday_puzzle_switch_the_vowel.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 289,
+    "link": "https://www.npr.org/2021/01/17/957639050/sunday-puzzle-switch-the-vowel",
+    "pubDate": "Sun, 17 Jan 2021 08:00:00 -0500",
+    "size": 4639809,
+    "title": "Sunday Puzzle: Switch the vowel"
+  },
+  "https://www.npr.org/2021/01/31/962412357/sunday-puzzle-game-of-words": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/01/20210131_wesun_sunday_puzzle_game_of_words.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 371,
+    "link": "https://www.npr.org/2021/01/31/962412357/sunday-puzzle-game-of-words",
+    "pubDate": "Sun, 31 Jan 2021 08:00:00 -0500",
+    "size": 5946768,
+    "title": "Sunday Puzzle: Game of words"
+  },
+  "https://www.npr.org/2021/02/07/964825882/sunday-puzzle-all-about-me": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/02/20210207_wesun_sunday_puzzle_all_about_me.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 315,
+    "link": "https://www.npr.org/2021/02/07/964825882/sunday-puzzle-all-about-me",
+    "pubDate": "Sun, 07 Feb 2021 08:00:00 -0500",
+    "size": 5043558,
+    "title": "Sunday Puzzle: All about me"
+  },
+  "https://www.npr.org/2021/02/14/967637320/sunday-puzzle-of-the-anagrams": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/02/20210214_wesun_sunday_puzzle_of_the_anagrams.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 358,
+    "link": "https://www.npr.org/2021/02/14/967637320/sunday-puzzle-of-the-anagrams",
+    "pubDate": "Sun, 14 Feb 2021 08:00:00 -0500",
+    "size": 5729847,
+    "title": "Sunday Puzzle: Of the anagrams"
+  },
+  "https://www.npr.org/2021/02/28/972103220/sunday-puzzle-you-got-an-a": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/02/20210228_wesun_sunday_puzzle_you_got_an_a.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 367,
+    "link": "https://www.npr.org/2021/02/28/972103220/sunday-puzzle-you-got-an-a",
+    "pubDate": "Sun, 28 Feb 2021 08:00:00 -0500",
+    "size": 5882402,
+    "title": "Sunday Puzzle: You got an a"
+  },
+  "https://www.npr.org/2021/03/07/974377830/sunday-puzzle-pb-and-j-time": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/03/20210307_wesun_sunday_puzzle_pb_and_j_time.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 342,
+    "link": "https://www.npr.org/2021/03/07/974377830/sunday-puzzle-pb-and-j-time",
+    "pubDate": "Sun, 07 Mar 2021 08:00:00 -0500",
+    "size": 5481161,
+    "title": "Sunday Puzzle: Pb and j time"
+  },
+  "https://www.npr.org/2021/03/14/976825069/sunday-puzzle-travel-the-globe": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/03/20210314_wesun_sunday_puzzle_travel_the_globe.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 341,
+    "link": "https://www.npr.org/2021/03/14/976825069/sunday-puzzle-travel-the-globe",
+    "pubDate": "Sun, 14 Mar 2021 08:00:00 -0500",
+    "size": 5470294,
+    "title": "Sunday Puzzle: Travel the globe"
+  },
+  "https://www.npr.org/2021/03/21/979537949/sunday-puzzle-play-the-game": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/03/20210321_wesun_sunday_puzzle_play_the_game.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 350,
+    "link": "https://www.npr.org/2021/03/21/979537949/sunday-puzzle-play-the-game",
+    "pubDate": "Sun, 21 Mar 2021 08:00:00 -0500",
+    "size": 5613654,
+    "title": "Sunday Puzzle: Play the game"
+  },
+  "https://www.npr.org/2021/03/28/981915586/sunday-puzzle-here-the-homophone": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/03/20210328_wesun_sunday_puzzle_here_the_homophone.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 329,
+    "link": "https://www.npr.org/2021/03/28/981915586/sunday-puzzle-here-the-homophone",
+    "pubDate": "Sun, 28 Mar 2021 08:00:00 -0500",
+    "size": 5273854,
+    "title": "Sunday Puzzle: Here the homophone"
+  },
+  "https://www.npr.org/2021/04/04/984102703/sunday-puzzle-old-riddles": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/04/20210404_wesun_sunday_puzzle_old_riddles.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 355,
+    "link": "https://www.npr.org/2021/04/04/984102703/sunday-puzzle-old-riddles",
+    "pubDate": "Sun, 04 Apr 2021 08:00:00 -0500",
+    "size": 5684289,
+    "title": "Sunday Puzzle: Old riddles"
+  },
+  "https://www.npr.org/2021/04/11/986093540/sunday-puzzle-whats-the-show": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/04/20210411_wesun_sunday_puzzle_whats_the_show.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 378,
+    "link": "https://www.npr.org/2021/04/11/986093540/sunday-puzzle-whats-the-show",
+    "pubDate": "Sun, 11 Apr 2021 08:00:00 -0500",
+    "size": 6050670,
+    "title": "Sunday Puzzle: Whats the show"
+  },
+  "https://www.npr.org/2021/04/18/988385478/sunday-puzzle-vowel-replacement": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/04/20210418_wesun_sunday_puzzle_vowel_replacement.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 339,
+    "link": "https://www.npr.org/2021/04/18/988385478/sunday-puzzle-vowel-replacement",
+    "pubDate": "Sun, 18 Apr 2021 08:00:00 -0500",
+    "size": 5436858,
+    "title": "Sunday Puzzle: Vowel replacement"
+  },
+  "https://www.npr.org/2021/05/02/992698744/sunday-puzzle-where-its-at": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/05/20210502_wesun_sunday_puzzle_where_its_at.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 334,
+    "link": "https://www.npr.org/2021/05/02/992698744/sunday-puzzle-where-its-at",
+    "pubDate": "Sun, 02 May 2021 08:00:00 -0500",
+    "size": 5345325,
+    "title": "Sunday Puzzle: Where its at"
+  },
+  "https://www.npr.org/2021/05/23/999454616/sunday-puzzle-name-that-city": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/05/20210523_wesun_sunday_puzzle_name_that_city.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 340,
+    "link": "https://www.npr.org/2021/05/23/999454616/sunday-puzzle-name-that-city",
+    "pubDate": "Sun, 23 May 2021 08:00:00 -0500",
+    "size": 5453994,
+    "title": "Sunday Puzzle: Name that city"
+  },
+  "https://www.npr.org/2021/05/30/1001564473/sunday-puzzle-double-double": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/05/20210530_wesun_sunday_puzzle_double_double.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 353,
+    "link": "https://www.npr.org/2021/05/30/1001564473/sunday-puzzle-double-double",
+    "pubDate": "Sun, 30 May 2021 08:00:00 -0500",
+    "size": 5654614,
+    "title": "Sunday Puzzle: Double double"
+  },
+  "https://www.npr.org/2021/06/13/1005890820/sunday-puzzle-7-famous-letters": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/06/20210613_wesun_sunday_puzzle_7_famous_letters.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 375,
+    "link": "https://www.npr.org/2021/06/13/1005890820/sunday-puzzle-7-famous-letters",
+    "pubDate": "Sun, 13 Jun 2021 08:00:00 -0500",
+    "size": 6008970,
+    "title": "Sunday Puzzle: 7 famous letters"
+  },
+  "https://www.npr.org/2021/06/20/1008352915/sunday-puzzle-hidden-cities": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/06/20210620_wesun_sunday_puzzle_hidden_cities.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 347,
+    "link": "https://www.npr.org/2021/06/20/1008352915/sunday-puzzle-hidden-cities",
+    "pubDate": "Sun, 20 Jun 2021 08:00:00 -0500",
+    "size": 5557648,
+    "title": "Sunday Puzzle: Hidden cities"
+  },
+  "https://www.npr.org/2021/07/04/1012889736/sunday-puzzle-letterheads": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/07/20210704_wesun_sunday_puzzle_letterheads.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 337,
+    "link": "https://www.npr.org/2021/07/04/1012889736/sunday-puzzle-letterheads",
+    "pubDate": "Sun, 04 Jul 2021 08:00:00 -0500",
+    "size": 5397151,
+    "title": "Sunday Puzzle: Letterheads"
+  },
+  "https://www.npr.org/2021/07/11/1014959492/sunday-puzzle-two-consonants": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/07/20210711_wesun_sunday_puzzle_two_consonants.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 338,
+    "link": "https://www.npr.org/2021/07/11/1014959492/sunday-puzzle-two-consonants",
+    "pubDate": "Sun, 11 Jul 2021 08:00:00 -0500",
+    "size": 5421811,
+    "title": "Sunday Puzzle: Two consonants"
+  },
+  "https://www.npr.org/2021/07/18/1017339265/sunday-puzzle-find-the-hidden-word": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/07/20210718_wesun_sunday_puzzle_find_the_hidden_word.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 347,
+    "link": "https://www.npr.org/2021/07/18/1017339265/sunday-puzzle-find-the-hidden-word",
+    "pubDate": "Sun, 18 Jul 2021 08:00:00 -0500",
+    "size": 5557230,
+    "title": "Sunday Puzzle: Find the hidden word"
+  },
+  "https://www.npr.org/2021/07/25/1020157642/sunday-puzzle-initial-clues": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/07/20210725_wesun_sunday_puzzle_initial_clues.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 320,
+    "link": "https://www.npr.org/2021/07/25/1020157642/sunday-puzzle-initial-clues",
+    "pubDate": "Sun, 25 Jul 2021 08:00:00 -0500",
+    "size": 5132165,
+    "title": "Sunday Puzzle: Initial clues"
+  },
+  "https://www.npr.org/2021/08/01/1023212471/sunday-puzzle-human-body-parts": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/08/20210801_wesun_sunday_puzzle_human_body_parts.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 334,
+    "link": "https://www.npr.org/2021/08/01/1023212471/sunday-puzzle-human-body-parts",
+    "pubDate": "Sun, 01 Aug 2021 08:00:00 -0500",
+    "size": 5346357,
+    "title": "Sunday Puzzle: Human body parts"
+  },
+  "https://www.npr.org/2021/08/08/1025782728/sunday-puzzle-accented-syllable": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/08/20210808_wesun_sunday_puzzle_accented_syllable.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 349,
+    "link": "https://www.npr.org/2021/08/08/1025782728/sunday-puzzle-accented-syllable",
+    "pubDate": "Sun, 08 Aug 2021 08:00:00 -0500",
+    "size": 5584815,
+    "title": "Sunday Puzzle: Accented syllable"
+  },
+  "https://www.npr.org/2021/08/29/1032007948/sunday-puzzle-category-match": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/08/20210829_wesun_sunday_puzzle_category_match.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 388,
+    "link": "https://www.npr.org/2021/08/29/1032007948/sunday-puzzle-category-match",
+    "pubDate": "Sun, 29 Aug 2021 08:00:00 -0500",
+    "size": 6221367,
+    "title": "Sunday Puzzle: Category match"
+  },
+  "https://www.npr.org/2021/09/05/1034331240/sunday-puzzle-two-consonants": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/09/20210905_wesun_sunday_puzzle_two_consonants.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 340,
+    "link": "https://www.npr.org/2021/09/05/1034331240/sunday-puzzle-two-consonants",
+    "pubDate": "Sun, 05 Sep 2021 08:00:00 -0500",
+    "size": 5450232,
+    "title": "Sunday Puzzle: Two consonants"
+  },
+  "https://www.npr.org/2021/10/10/1044719932/sunday-puzzle-mind-your-ds-and-ts": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/10/20211010_wesun_sunday_puzzle_mind_your_ds_and_ts.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 324,
+    "link": "https://www.npr.org/2021/10/10/1044719932/sunday-puzzle-mind-your-ds-and-ts",
+    "pubDate": "Sun, 10 Oct 2021 08:00:00 -0500",
+    "size": 5199039,
+    "title": "Sunday Puzzle: Mind your ds and ts"
+  },
+  "https://www.npr.org/2021/10/24/1048485112/sunday-puzzle-its-all-about-the-categories": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/10/20211024_wesun_sunday_puzzle_its_all_about_the_categories.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 367,
+    "link": "https://www.npr.org/2021/10/24/1048485112/sunday-puzzle-its-all-about-the-categories",
+    "pubDate": "Sun, 24 Oct 2021 08:00:00 -0500",
+    "size": 5875715,
+    "title": "Sunday Puzzle: Its all about the categories"
+  },
+  "https://www.npr.org/2021/11/14/1055538268/sunday-puzzle-start-at-the-end": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/11/20211114_wesun_sunday_puzzle_start_at_the_end.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 347,
+    "link": "https://www.npr.org/2021/11/14/1055538268/sunday-puzzle-start-at-the-end",
+    "pubDate": "Sun, 14 Nov 2021 08:00:00 -0500",
+    "size": 5565589,
+    "title": "Sunday Puzzle: Start at the end"
+  },
+  "https://www.npr.org/2021/11/21/1057517618/sunday-puzzle-wordy-to-worldly": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/11/20211121_wesun_sunday_puzzle_wordy_to_worldly.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 329,
+    "link": "https://www.npr.org/2021/11/21/1057517618/sunday-puzzle-wordy-to-worldly",
+    "pubDate": "Sun, 21 Nov 2021 08:00:00 -0500",
+    "size": 5268838,
+    "title": "Sunday Puzzle: Wordy to worldly"
+  },
+  "https://www.npr.org/2021/12/05/1061517686/sunday-puzzle-its-not-rhyme-thyme": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/12/20211205_wesun_sunday_puzzle_its_not_rhyme_thyme.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 317,
+    "link": "https://www.npr.org/2021/12/05/1061517686/sunday-puzzle-its-not-rhyme-thyme",
+    "pubDate": "Sun, 05 Dec 2021 08:00:00 -0500",
+    "size": 5074069,
+    "title": "Sunday Puzzle: Its not rhyme thyme"
+  },
+  "https://www.npr.org/2021/12/12/1063396840/sunday-puzzle-what-rhymes-with-tourist-site": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/12/20211212_wesun_sunday_puzzle_what_rhymes_with_tourist_site.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 343,
+    "link": "https://www.npr.org/2021/12/12/1063396840/sunday-puzzle-what-rhymes-with-tourist-site",
+    "pubDate": "Sun, 12 Dec 2021 08:00:00 -0500",
+    "size": 5502059,
+    "title": "Sunday Puzzle: What rhymes with tourist site"
+  },
+  "https://www.npr.org/2021/12/19/1065524934/sunday-puzzle-yes-you-candy": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2021/12/20211219_wesun_sunday_puzzle_yes_you_candy.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 364,
+    "link": "https://www.npr.org/2021/12/19/1065524934/sunday-puzzle-yes-you-candy",
+    "pubDate": "Sun, 19 Dec 2021 08:00:00 -0500",
+    "size": 5826396,
+    "title": "Sunday Puzzle: Yes you candy"
+  },
+  "https://www.npr.org/2022/01/02/1069562198/sunday-puzzle-happy-new-ear": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/01/20220102_wesun_puzzle.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 346,
+    "link": "https://www.npr.org/2022/01/02/1069562198/sunday-puzzle-happy-new-ear",
+    "pubDate": "Sun, 02 Jan 2022 08:00:00 -0500",
+    "size": 5538422,
+    "title": "Sunday Puzzle: Happy new ear"
+  },
+  "https://www.npr.org/2022/01/16/1073335623/sunday-puzzle-hitting-the-right-key": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/01/20220116_wesun_sunday_puzzle_hitting_the_right_key.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 353,
+    "link": "https://www.npr.org/2022/01/16/1073335623/sunday-puzzle-hitting-the-right-key",
+    "pubDate": "Sun, 16 Jan 2022 08:00:00 -0500",
+    "size": 5657958,
+    "title": "Sunday Puzzle: Hitting the right key"
+  },
+  "https://www.npr.org/2022/01/23/1074726996/sunday-puzzle-stuck-in-the-middle": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/01/20220123_wesun_sunday_puzzle_stuck_in_the_middle.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 351,
+    "link": "https://www.npr.org/2022/01/23/1074726996/sunday-puzzle-stuck-in-the-middle",
+    "pubDate": "Sun, 23 Jan 2022 08:00:00 -0500",
+    "size": 5624939,
+    "title": "Sunday Puzzle: Stuck in the middle"
+  },
+  "https://www.npr.org/2022/02/06/1078250432/sunday-puzzle-terrible-twos": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/02/20220206_wesun_sunday_puzzle_terrible_twos.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 355,
+    "link": "https://www.npr.org/2022/02/06/1078250432/sunday-puzzle-terrible-twos",
+    "pubDate": "Sun, 06 Feb 2022 08:00:00 -0500",
+    "size": 5688887,
+    "title": "Sunday Puzzle: Terrible twos"
+  },
+  "https://www.npr.org/2022/02/13/1079986895/sunday-puzzle-take-a-deep-breath": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/02/20220213_wesun_sunday_puzzle_take_a_deep_breath.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 352,
+    "link": "https://www.npr.org/2022/02/13/1079986895/sunday-puzzle-take-a-deep-breath",
+    "pubDate": "Sun, 13 Feb 2022 08:00:00 -0500",
+    "size": 5637896,
+    "title": "Sunday Puzzle: Take a deep breath"
+  },
+  "https://www.npr.org/2022/02/20/1081951257/sunday-puzzle-thats-just-capital": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/02/20220220_wesun_sunday_puzzle_thats_just_capital.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 369,
+    "link": "https://www.npr.org/2022/02/20/1081951257/sunday-puzzle-thats-just-capital",
+    "pubDate": "Sun, 20 Feb 2022 08:00:00 -0500",
+    "size": 5912077,
+    "title": "Sunday Puzzle: Thats just capital"
+  },
+  "https://www.npr.org/2022/02/27/1083032736/sunday-puzzle-opposites-attract": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/02/20220227_wesun_sunday_puzzle_opposites_attract.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 347,
+    "link": "https://www.npr.org/2022/02/27/1083032736/sunday-puzzle-opposites-attract",
+    "pubDate": "Sun, 27 Feb 2022 08:00:00 -0500",
+    "size": 5567261,
+    "title": "Sunday Puzzle: Opposites attract"
+  },
+  "https://www.npr.org/2022/03/06/1084744124/sunday-puzzle-may-the-odds-be-in-your-favor": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/03/20220306_wesun_sunday_puzzle_may_the_odds_be_in_your_favor.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 351,
+    "link": "https://www.npr.org/2022/03/06/1084744124/sunday-puzzle-may-the-odds-be-in-your-favor",
+    "pubDate": "Sun, 06 Mar 2022 08:00:00 -0500",
+    "size": 5620760,
+    "title": "Sunday Puzzle: May the odds be in your favor"
+  },
+  "https://www.npr.org/2022/03/13/1085833046/sunday-puzzle-word-sandwiches": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/03/20220313_wesun_sunday_puzzle_word_sandwiches.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 341,
+    "link": "https://www.npr.org/2022/03/13/1085833046/sunday-puzzle-word-sandwiches",
+    "pubDate": "Sun, 13 Mar 2022 08:00:00 -0500",
+    "size": 5459427,
+    "title": "Sunday Puzzle: Word sandwiches"
+  },
+  "https://www.npr.org/2022/03/20/1087723927/sunday-puzzle-put-your-tie-on": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/03/20220320_wesun_sunday_puzzle_put_your_tie_on.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 323,
+    "link": "https://www.npr.org/2022/03/20/1087723927/sunday-puzzle-put-your-tie-on",
+    "pubDate": "Sun, 20 Mar 2022 08:00:00 -0500",
+    "size": 5175633,
+    "title": "Sunday Puzzle: Put your tie on"
+  },
+  "https://www.npr.org/2022/03/27/1088994591/sunday-puzzle-vowelin-for-you": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/03/20220327_wesun_sunday_puzzle_vowelin_for_you.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 328,
+    "link": "https://www.npr.org/2022/03/27/1088994591/sunday-puzzle-vowelin-for-you",
+    "pubDate": "Sun, 27 Mar 2022 08:00:00 -0500",
+    "size": 5248776,
+    "title": "Sunday Puzzle: Vowelin for you"
+  },
+  "https://www.npr.org/2022/04/03/1090460775/sunday-puzzle-it-takes-two": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/04/20220403_wesun_sunday_puzzle_it_takes_two.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 379,
+    "link": "https://www.npr.org/2022/04/03/1090460775/sunday-puzzle-it-takes-two",
+    "pubDate": "Sun, 03 Apr 2022 08:00:00 -0500",
+    "size": 6074663,
+    "title": "Sunday Puzzle: It takes two"
+  },
+  "https://www.npr.org/2022/04/10/1091879977/sunday-puzzle-w-first-and-last-its-the-law": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/04/20220410_wesun_sunday_puzzle_w_first_and_last_its_the_law.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 353,
+    "link": "https://www.npr.org/2022/04/10/1091879977/sunday-puzzle-w-first-and-last-its-the-law",
+    "pubDate": "Sun, 10 Apr 2022 08:00:00 -0500",
+    "size": 5662974,
+    "title": "Sunday Puzzle: W first and last its the law"
+  },
+  "https://www.npr.org/2022/04/17/1093198273/sunday-puzzle-things-in-common": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/04/20220417_wesun_sunday_puzzle_things_in_common.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 353,
+    "link": "https://www.npr.org/2022/04/17/1093198273/sunday-puzzle-things-in-common",
+    "pubDate": "Sun, 17 Apr 2022 08:00:00 -0500",
+    "size": 5656286,
+    "title": "Sunday Puzzle: Things in common"
+  },
+  "https://www.npr.org/2022/05/01/1095762239/sunday-puzzle-tucked-away-in-the-capital": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/05/20220501_wesun_sunday_puzzle_tucked_away_in_the_capital.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 346,
+    "link": "https://www.npr.org/2022/05/01/1095762239/sunday-puzzle-tucked-away-in-the-capital",
+    "pubDate": "Sun, 01 May 2022 08:00:00 -0500",
+    "size": 5536332,
+    "title": "Sunday Puzzle: Tucked away in the capital"
+  },
+  "https://www.npr.org/2022/05/08/1097395061/sunday-puzzle-bearing-arms": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/05/20220508_wesun_sunday_puzzle_bearing_arms.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 368,
+    "link": "https://www.npr.org/2022/05/08/1097395061/sunday-puzzle-bearing-arms",
+    "pubDate": "Sun, 08 May 2022 08:00:00 -0500",
+    "size": 5893269,
+    "title": "Sunday Puzzle: Bearing arms"
+  },
+  "https://www.npr.org/2022/05/15/1098966112/sunday-puzzle-sandwich-the-letters": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/05/20220515_wesun_sunday_puzzle_sandwich_the_letters.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 357,
+    "link": "https://www.npr.org/2022/05/15/1098966112/sunday-puzzle-sandwich-the-letters",
+    "pubDate": "Sun, 15 May 2022 08:00:00 -0500",
+    "size": 5722324,
+    "title": "Sunday Puzzle: Sandwich the letters"
+  },
+  "https://www.npr.org/2022/05/22/1100539535/sunday-puzzle-just-a-d-away": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/05/20220522_wesun_sunday_puzzle_just_a_d_away.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 381,
+    "link": "https://www.npr.org/2022/05/22/1100539535/sunday-puzzle-just-a-d-away",
+    "pubDate": "Sun, 22 May 2022 08:00:00 -0500",
+    "size": 6108518,
+    "title": "Sunday Puzzle: Just a d away"
+  },
+  "https://www.npr.org/2022/06/05/1103084950/sunday-puzzle-hidden-capitals": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/06/20220605_wesun_sunday_puzzle_hidden_capitals.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 339,
+    "link": "https://www.npr.org/2022/06/05/1103084950/sunday-puzzle-hidden-capitals",
+    "pubDate": "Sun, 05 Jun 2022 08:00:00 -0500",
+    "size": 5424737,
+    "title": "Sunday Puzzle: Hidden capitals"
+  },
+  "https://www.npr.org/2022/06/26/1107653507/sunday-puzzle-sounds-like-a-tv-show": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/06/20220626_wesun_sunday_puzzle_sounds_like_a_tv_show.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 366,
+    "link": "https://www.npr.org/2022/06/26/1107653507/sunday-puzzle-sounds-like-a-tv-show",
+    "pubDate": "Sun, 26 Jun 2022 08:00:00 -0500",
+    "size": 5866102,
+    "title": "Sunday Puzzle: Sounds like a tv show"
+  },
+  "https://www.npr.org/2022/07/10/1110685488/sunday-puzzle-theres-a-word-somewhere-in-there": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/07/20220710_wesun_sunday_puzzle_theres_a_word_somewhere_in_there.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 360,
+    "link": "https://www.npr.org/2022/07/10/1110685488/sunday-puzzle-theres-a-word-somewhere-in-there",
+    "pubDate": "Sun, 10 Jul 2022 08:00:00 -0500",
+    "size": 5763284,
+    "title": "Sunday Puzzle: Theres a word somewhere in there"
+  },
+  "https://www.npr.org/2022/07/17/1111886497/sunday-puzzle-know-the-middle-to-solve-the-riddle": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/07/20220717_wesun_sunday_puzzle_know_the_middle_to_solve_the_riddle.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 379,
+    "link": "https://www.npr.org/2022/07/17/1111886497/sunday-puzzle-know-the-middle-to-solve-the-riddle",
+    "pubDate": "Sun, 17 Jul 2022 08:00:00 -0500",
+    "size": 6066722,
+    "title": "Sunday Puzzle: Know the middle to solve the riddle"
+  },
+  "https://www.npr.org/2022/08/07/1116218368/sunday-puzzle-cities-of-america": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/08/20220807_wesun_puzzle_08-07-22.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 383,
+    "link": "https://www.npr.org/2022/08/07/1116218368/sunday-puzzle-cities-of-america",
+    "pubDate": "Sun, 07 Aug 2022 08:00:00 -0500",
+    "size": 6128580,
+    "title": "Sunday Puzzle: Cities of america"
+  },
+  "https://www.npr.org/2022/08/14/1117390821/sunday-puzzle-this-is-how-it-begins": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/08/20220814_wesun_sunday_puzzle_this_is_how_it_begins.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 367,
+    "link": "https://www.npr.org/2022/08/14/1117390821/sunday-puzzle-this-is-how-it-begins",
+    "pubDate": "Sun, 14 Aug 2022 08:00:00 -0500",
+    "size": 5874461,
+    "title": "Sunday Puzzle: This is how it begins"
+  },
+  "https://www.npr.org/2022/08/21/1118632912/sunday-puzzle-double-down": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/08/20220821_wesun_sunday_puzzle_double_down.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 386,
+    "link": "https://www.npr.org/2022/08/21/1118632912/sunday-puzzle-double-down",
+    "pubDate": "Sun, 21 Aug 2022 08:00:00 -0500",
+    "size": 6190020,
+    "title": "Sunday Puzzle: Double down"
+  },
+  "https://www.npr.org/2022/08/28/1119804026/sunday-puzzle-switcharoo": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/08/20220828_wesun_sunday_puzzle_switcharoo.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 325,
+    "link": "https://www.npr.org/2022/08/28/1119804026/sunday-puzzle-switcharoo",
+    "pubDate": "Sun, 28 Aug 2022 08:00:00 -0500",
+    "size": 5208652,
+    "title": "Sunday Puzzle: Switcharoo"
+  },
+  "https://www.npr.org/2022/09/04/1120945019/sunday-puzzle-what-goes-around-comes-around": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/09/20220904_wesun_sunday_puzzle_what_goes_around_comes_around.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 369,
+    "link": "https://www.npr.org/2022/09/04/1120945019/sunday-puzzle-what-goes-around-comes-around",
+    "pubDate": "Sun, 04 Sep 2022 08:00:00 -0500",
+    "size": 5907062,
+    "title": "Sunday Puzzle: What goes around comes around"
+  },
+  "https://www.npr.org/2022/09/11/1122220815/sunday-puzzle-word-scramble": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/09/20220911_wesun_sunday_puzzle_word_scramble.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 372,
+    "link": "https://www.npr.org/2022/09/11/1122220815/sunday-puzzle-word-scramble",
+    "pubDate": "Sun, 11 Sep 2022 08:00:00 -0500",
+    "size": 5955545,
+    "title": "Sunday Puzzle: Word scramble"
+  },
+  "https://www.npr.org/2022/09/18/1123647605/sunday-puzzle-categories-galore": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/09/20220918_wesun_sunday_puzzle_categories_galore.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 395,
+    "link": "https://www.npr.org/2022/09/18/1123647605/sunday-puzzle-categories-galore",
+    "pubDate": "Sun, 18 Sep 2022 08:00:00 -0500",
+    "size": 6321677,
+    "title": "Sunday Puzzle: Categories galore"
+  },
+  "https://www.npr.org/2022/09/25/1124931137/sunday-puzzle-find-the-sport": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/09/20220925_wesun_sunday_puzzle_find_the_sport.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 374,
+    "link": "https://www.npr.org/2022/09/25/1124931137/sunday-puzzle-find-the-sport",
+    "pubDate": "Sun, 25 Sep 2022 08:00:00 -0500",
+    "size": 5988982,
+    "title": "Sunday Puzzle: Find the sport"
+  },
+  "https://www.npr.org/2022/10/09/1127678741/sunday-puzzle-corporate-concealment": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/10/20221009_wesun_sunday_puzzle_corporate_concealment.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 383,
+    "link": "https://www.npr.org/2022/10/09/1127678741/sunday-puzzle-corporate-concealment",
+    "pubDate": "Sun, 09 Oct 2022 08:00:00 -0500",
+    "size": 6143627,
+    "title": "Sunday Puzzle: Corporate concealment"
+  },
+  "https://www.npr.org/2022/10/16/1129314851/sunday-puzzle-words-of-a-feather": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/10/20221016_wesun_sunday_puzzle_words_of_a_feather.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 363,
+    "link": "https://www.npr.org/2022/10/16/1129314851/sunday-puzzle-words-of-a-feather",
+    "pubDate": "Sun, 16 Oct 2022 08:00:00 -0500",
+    "size": 5818036,
+    "title": "Sunday Puzzle: Words of a feather"
+  },
+  "https://www.npr.org/2022/11/06/1134294979/sunday-puzzle-laundry-day-challenge": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/11/20221106_wesun_sunday_puzzle_laundry_day_challenge.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 372,
+    "link": "https://www.npr.org/2022/11/06/1134294979/sunday-puzzle-laundry-day-challenge",
+    "pubDate": "Sun, 06 Nov 2022 08:00:00 -0500",
+    "size": 5957217,
+    "title": "Sunday Puzzle: Laundry day challenge"
+  },
+  "https://www.npr.org/2022/11/27/1139275402/sunday-puzzle-jokes-on-you": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2022/11/20221127_wesun_sunday_puzzle_jokes_on_you.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 351,
+    "link": "https://www.npr.org/2022/11/27/1139275402/sunday-puzzle-jokes-on-you",
+    "pubDate": "Sun, 27 Nov 2022 08:00:00 -0500",
+    "size": 5630373,
+    "title": "Sunday Puzzle: Jokes on you"
+  },
+  "https://www.npr.org/2023/01/15/1149263976/sunday-puzzle-all-about-the-as": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/01/20230115_wesun_sunday_puzzle_all_about_the_as.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 361,
+    "link": "https://www.npr.org/2023/01/15/1149263976/sunday-puzzle-all-about-the-as",
+    "pubDate": "Sun, 15 Jan 2023 08:00:00 -0500",
+    "size": 5779166,
+    "title": "Sunday Puzzle: All about the as"
+  },
+  "https://www.npr.org/2023/01/29/1152327438/sunday-puzzle-animal-additions": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/01/20230129_wesun_sunday_puzzle_animal_additions.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 378,
+    "link": "https://www.npr.org/2023/01/29/1152327438/sunday-puzzle-animal-additions",
+    "pubDate": "Sun, 29 Jan 2023 08:00:00 -0500",
+    "size": 6061707,
+    "title": "Sunday Puzzle: Animal additions"
+  },
+  "https://www.npr.org/2023/02/05/1154506427/sunday-puzzle-double-or-nothing": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/02/20230205_wesun_sunday_puzzle_double_or_nothing.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 359,
+    "link": "https://www.npr.org/2023/02/05/1154506427/sunday-puzzle-double-or-nothing",
+    "pubDate": "Sun, 05 Feb 2023 08:00:00 -0500",
+    "size": 5757850,
+    "title": "Sunday Puzzle: Double or nothing"
+  },
   "https://www.npr.org/2023/05/14/1176014675/sunday-puzzle-animal-anagrams": {
     "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/05/20230514_wesun_sunday_puzzle_animal_anagrams.mp3",
     "description": "Mitchell Szczepanczyk plays the puzzle with puzzlemaster Will Shortz and NPR's Ayesha Rascoe.",
@@ -35,6 +1862,15 @@
     "size": 6598366,
     "title": "Sunday Puzzle: Two Words, Scrambled Please"
   },
+  "https://www.npr.org/2023/07/23/1189601109/sunday-puzzle-can-you-guess-these-popular-tv-shows": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/07/20230723_wesun_sunday_puzzle_can_you_guess_these_popular_tv_shows.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 368,
+    "link": "https://www.npr.org/2023/07/23/1189601109/sunday-puzzle-can-you-guess-these-popular-tv-shows",
+    "pubDate": "Sun, 23 Jul 2023 08:00:00 -0500",
+    "size": 5893687,
+    "title": "Sunday Puzzle: Can you guess these popular tv shows"
+  },
   "https://www.npr.org/2023/07/30/1190970464/sunday-puzzle-let-the-categories-guide-you": {
     "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/07/20230730_wesun_sunday_puzzle_730.mp3",
     "description": "NPR's Ayesha Rascoe plays the puzzle with NPR One listener Mary Butler and puzzle master Will Shortz.",
@@ -52,6 +1888,15 @@
     "pubDate": "Sun, 13 Aug 2023 07:54:49 -0400",
     "size": 6646014,
     "title": "Sunday Puzzle: Fill in the Blank"
+  },
+  "https://www.npr.org/2023/08/20/1194416790/sunday-puzzle-you-better-make-it-last": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/08/20230820_wesun_sunday_puzzle_you_better_make_it_last.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 383,
+    "link": "https://www.npr.org/2023/08/20/1194416790/sunday-puzzle-you-better-make-it-last",
+    "pubDate": "Sun, 20 Aug 2023 08:00:00 -0500",
+    "size": 6134431,
+    "title": "Sunday Puzzle: You better make it last"
   },
   "https://www.npr.org/2023/08/27/1196187318/sunday-puzzle-from-city-to-city": {
     "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/08/20230827_wesun_sunday_puzzle_from_city_to_city.mp3",
@@ -125,6 +1970,15 @@
     "size": 6316244,
     "title": "Sunday Puzzle: Linking Arms"
   },
+  "https://www.npr.org/2023/12/03/1216754014/sunday-puzzle-state-that-city": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/12/20231203_wesun_sunday_puzzle_state_that_city.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 366,
+    "link": "https://www.npr.org/2023/12/03/1216754014/sunday-puzzle-state-that-city",
+    "pubDate": "Sun, 03 Dec 2023 08:00:00 -0500",
+    "size": 5865684,
+    "title": "Sunday Puzzle: State that city"
+  },
   "https://www.npr.org/2023/12/10/1218176211/sunday-puzzle-clues-come-in-twos": {
     "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/12/20231210_wesun_sunday_puzzle_clues_come_in_twos.mp3",
     "description": "NPR's Ayesha Rascoe plays the puzzle with listener Xavier Smith and puzzle master Will Shortz.",
@@ -142,6 +1996,24 @@
     "pubDate": "Sun, 17 Dec 2023 07:52:27 -0500",
     "size": 5745729,
     "title": "Sunday Puzzle: S.N. no L"
+  },
+  "https://www.npr.org/2023/12/24/1221282567/sunday-puzzle-an-anatomy-lesson": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/12/20231224_wesun_sunday_puzzle_an_anatomy_lesson.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 395,
+    "link": "https://www.npr.org/2023/12/24/1221282567/sunday-puzzle-an-anatomy-lesson",
+    "pubDate": "Sun, 24 Dec 2023 08:00:00 -0500",
+    "size": 6323349,
+    "title": "Sunday Puzzle: An anatomy lesson"
+  },
+  "https://www.npr.org/2023/12/31/1222229102/sunday-puzzle-2023s-names-in-the-news": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/12/20231231_wesun_sunday_puzzle_2023s_names_in_the_news.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 403,
+    "link": "https://www.npr.org/2023/12/31/1222229102/sunday-puzzle-2023s-names-in-the-news",
+    "pubDate": "Sun, 31 Dec 2023 08:00:00 -0500",
+    "size": 6449991,
+    "title": "Sunday Puzzle: 2023s names in the news"
   },
   "https://www.npr.org/2024/01/07/1223294475/sunday-puzzle-silent-letters": {
     "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/01/20240107_wesun_sunday_puzzle_01072023.mp3",
@@ -161,6 +2033,15 @@
     "size": 5409690,
     "title": "Sunday Puzzle: True or False"
   },
+  "https://www.npr.org/2024/01/21/1225885765/sunday-puzzle-lets-start-and-end-the-same": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/01/20240121_wesun_sunday_puzzle_lets_start_and_end_the_same.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 384,
+    "link": "https://www.npr.org/2024/01/21/1225885765/sunday-puzzle-lets-start-and-end-the-same",
+    "pubDate": "Sun, 21 Jan 2024 08:00:00 -0500",
+    "size": 6144462,
+    "title": "Sunday Puzzle: Lets start and end the same"
+  },
   "https://www.npr.org/2024/01/28/1227420115/sunday-puzzle-in-and-out": {
     "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/01/20240128_wesun_sunday_puzzle_in_and_out.mp3",
     "description": "Ayesha Rascoe plays the puzzle with NPR Puzzle Master Will Shortz and listener Chris Olig from Verona, Wisconsin.",
@@ -178,6 +2059,15 @@
     "pubDate": "Sun, 04 Feb 2024 07:59:49 -0500",
     "size": 5996505,
     "title": "Sunday Puzzle: Inside the Country"
+  },
+  "https://www.npr.org/2024/02/11/1230606447/sunday-puzzle-youd-better-sit-down-for-this-one": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/02/20240211_wesun_sunday_puzzle_youd_better_sit_down_for_this_one.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 403,
+    "link": "https://www.npr.org/2024/02/11/1230606447/sunday-puzzle-youd-better-sit-down-for-this-one",
+    "pubDate": "Sun, 11 Feb 2024 08:00:00 -0500",
+    "size": 6456678,
+    "title": "Sunday Puzzle: Youd better sit down for this one"
   },
   "https://www.npr.org/2024/02/18/1232027200/sunday-puzzle-p-is-for-president": {
     "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/02/20240218_wesun_sunday_puzzle_p_is_for_president.mp3",
@@ -205,6 +2095,24 @@
     "pubDate": "Sun, 07 Apr 2024 08:00:25 -0400",
     "size": 6039137,
     "title": "Sunday Puzzle: Idioms for the eclipse"
+  },
+  "https://www.npr.org/2024/04/21/1245846902/sunday-puzzle-now-thats-a-smart-puzzle": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/04/20240421_wesun_sunday_puzzle_now_thats_a_smart_puzzle.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 343,
+    "link": "https://www.npr.org/2024/04/21/1245846902/sunday-puzzle-now-thats-a-smart-puzzle",
+    "pubDate": "Sun, 21 Apr 2024 08:00:00 -0500",
+    "size": 5502895,
+    "title": "Sunday Puzzle: Now thats a smart puzzle"
+  },
+  "https://www.npr.org/2024/04/28/1247516088/sunday-puzzle-rearrange-and-match-the-clues": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/04/20240428_wesun_sunday_puzzle_rearrange_and_match_the_clues.mp3",
+    "description": "Will Shortz presents the Sunday Puzzle on NPR's Weekend Edition Sunday.",
+    "duration": 355,
+    "link": "https://www.npr.org/2024/04/28/1247516088/sunday-puzzle-rearrange-and-match-the-clues",
+    "pubDate": "Sun, 28 Apr 2024 08:00:00 -0500",
+    "size": 5687215,
+    "title": "Sunday Puzzle: Rearrange and match the clues"
   },
   "https://www.npr.org/2024/05/12/1250440016/sunday-puzzle-six-letter-words-with-four-vowels-and-two-consonants": {
     "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/05/20240512_wesun_sunday_puzzle_six-letter_words_with_four_vowels_and_two_consonants.mp3",
