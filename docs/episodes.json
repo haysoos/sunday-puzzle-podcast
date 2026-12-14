@@ -1,4 +1,229 @@
 {
+  "https://www.npr.org/2023/05/14/1176014675/sunday-puzzle-animal-anagrams": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/05/20230514_wesun_sunday_puzzle_animal_anagrams.mp3",
+    "description": "Mitchell Szczepanczyk plays the puzzle with puzzlemaster Will Shortz and NPR's Ayesha Rascoe.",
+    "duration": 385,
+    "link": "https://www.npr.org/2023/05/14/1176014675/sunday-puzzle-animal-anagrams",
+    "pubDate": "Sun, 14 May 2023 08:01:10 -0400",
+    "size": 6161181,
+    "title": "Sunday Puzzle: Animal Anagrams"
+  },
+  "https://www.npr.org/2023/06/25/1183823383/sunday-puzzle-opposites-attract": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/06/20230625_wesun_opposites_attract.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with winner Nancy Tolisano and puzzlemaster Will Shortz",
+    "duration": 354,
+    "link": "https://www.npr.org/2023/06/25/1183823383/sunday-puzzle-opposites-attract",
+    "pubDate": "Sun, 25 Jun 2023 07:59:05 -0400",
+    "size": 5668407,
+    "title": "Sunday Puzzle: Opposites Attract"
+  },
+  "https://www.npr.org/2023/07/02/1184830903/sunday-puzzle-time-to-flip-flop": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/07/20230702_wesun_time_to_flip-flop.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with listener Kendra Armer, of San Carlos, California, along with Weekend Edition puzzlemaster Will Shortz.",
+    "duration": 352,
+    "link": "https://www.npr.org/2023/07/02/1184830903/sunday-puzzle-time-to-flip-flop",
+    "pubDate": "Sun, 02 Jul 2023 07:58:34 -0400",
+    "size": 5636642,
+    "title": "Sunday Puzzle: Time to Flip-Flop!"
+  },
+  "https://www.npr.org/2023/07/16/1187565845/sunday-puzzle-two-words-scrambled-please": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/07/20230716_wesun_two_words_scrambled_please.mp3",
+    "description": "NPR's Sacha Pfeiffer plays the puzzle with KCRW listener Mark Powell of Tujunga, California and puzzlemaster Will Shortz.",
+    "duration": 412,
+    "link": "https://www.npr.org/2023/07/16/1187565845/sunday-puzzle-two-words-scrambled-please",
+    "pubDate": "Sun, 16 Jul 2023 08:04:06 -0400",
+    "size": 6598366,
+    "title": "Sunday Puzzle: Two Words, Scrambled Please"
+  },
+  "https://www.npr.org/2023/07/30/1190970464/sunday-puzzle-let-the-categories-guide-you": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/07/20230730_wesun_sunday_puzzle_730.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with NPR One listener Mary Butler and puzzle master Will Shortz.",
+    "duration": 359,
+    "link": "https://www.npr.org/2023/07/30/1190970464/sunday-puzzle-let-the-categories-guide-you",
+    "pubDate": "Sun, 30 Jul 2023 08:02:07 -0400",
+    "size": 5756178,
+    "title": "Sunday Puzzle: Let the Categories Guide You"
+  },
+  "https://www.npr.org/2023/08/13/1193621080/sunday-puzzle-fill-in-the-blank": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/08/20230813_wesun_sunday_puzzle_fill_in_the_blank.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with Jeff Forster of Pittsburgh, Pennsylvania and puzzlemaster Will Shortz.",
+    "duration": 415,
+    "link": "https://www.npr.org/2023/08/13/1193621080/sunday-puzzle-fill-in-the-blank",
+    "pubDate": "Sun, 13 Aug 2023 07:54:49 -0400",
+    "size": 6646014,
+    "title": "Sunday Puzzle: Fill in the Blank"
+  },
+  "https://www.npr.org/2023/08/27/1196187318/sunday-puzzle-from-city-to-city": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/08/20230827_wesun_sunday_puzzle_from_city_to_city.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with KUOP listener Kevin Hicks and puzzlemaster Will Shortz.",
+    "duration": 331,
+    "link": "https://www.npr.org/2023/08/27/1196187318/sunday-puzzle-from-city-to-city",
+    "pubDate": "Sun, 27 Aug 2023 08:14:37 -0400",
+    "size": 5308962,
+    "title": "Sunday Puzzle: From City to City"
+  },
+  "https://www.npr.org/2023/09/03/1197212316/sunday-puzzle-h-r-you-ready-to-play-the-puzzle": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/09/20230903_wesun_hr_you_ready_to_play_the_puzzle_.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with WESA listener Alice Doolittle of Pittsburgh, PA and puzzlemaster Will Shortz.",
+    "duration": 361,
+    "link": "https://www.npr.org/2023/09/03/1197212316/sunday-puzzle-h-r-you-ready-to-play-the-puzzle",
+    "pubDate": "Sun, 03 Sep 2023 08:04:50 -0400",
+    "size": 5785854,
+    "title": "Sunday Puzzle: H.R. You Ready to Play the Puzzle?"
+  },
+  "https://www.npr.org/2023/09/17/1199997087/sunday-puzzle-home-run": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/09/20230917_wesun_sunday_puzzle_home_run.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with listener Geri Meldon of Deerfield, Florida, and puzzlemaster Will Shortz.",
+    "duration": 373,
+    "link": "https://www.npr.org/2023/09/17/1199997087/sunday-puzzle-home-run",
+    "pubDate": "Sun, 17 Sep 2023 07:54:35 -0400",
+    "size": 5983966,
+    "title": "Sunday Puzzle: Home Run!"
+  },
+  "https://www.npr.org/2023/09/24/1201320604/sunday-puzzle-back-to-class": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/09/20230924_wesun_sunday_puzzle_back_to_class_.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with listener Jim Wiechmann of West Lynn, Oregon and puzzlemaster Will Shortz.",
+    "duration": 401,
+    "link": "https://www.npr.org/2023/09/24/1201320604/sunday-puzzle-back-to-class",
+    "pubDate": "Sun, 24 Sep 2023 08:00:38 -0400",
+    "size": 6416972,
+    "title": "Sunday Puzzle: Back to Class!"
+  },
+  "https://www.npr.org/2023/10/01/1202849224/sunday-puzzle-an-i-and-an-a-the-long-way": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/10/20231001_wesun_sunday_puzzle_an_i_and_an_a_the_long_way_.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with listener Jonathan Cosin of West Hartford, Connecticut, and Weekend Edition puzzlemaster Will Shortz.",
+    "duration": 380,
+    "link": "https://www.npr.org/2023/10/01/1202849224/sunday-puzzle-an-i-and-an-a-the-long-way",
+    "pubDate": "Sun, 01 Oct 2023 07:58:52 -0400",
+    "size": 6083440,
+    "title": "Sunday Puzzle: An I and an A, the Long Way."
+  },
+  "https://www.npr.org/2023/10/22/1207861491/sunday-puzzle-here-we-go-oo": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/10/20231022_wesun_sunday_puzzle_here_we_gooo.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with WAMU and KETR listener Robert Flood of Allen, Texas, and puzzlemaster Will Shortz.",
+    "duration": 330,
+    "link": "https://www.npr.org/2023/10/22/1207861491/sunday-puzzle-here-we-go-oo",
+    "pubDate": "Sun, 22 Oct 2023 08:06:59 -0400",
+    "size": 5288064,
+    "title": "Sunday Puzzle: Here We Go(oo)!"
+  },
+  "https://www.npr.org/2023/11/05/1210456601/sunday-puzzle-hidden-cities": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/11/20231105_wesun_sunday_puzzle_hidden_cities.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with KQED listener Marcus Ewert and puzzle master Will Shortz.",
+    "duration": 388,
+    "link": "https://www.npr.org/2023/11/05/1210456601/sunday-puzzle-hidden-cities",
+    "pubDate": "Sun, 05 Nov 2023 08:01:09 -0500",
+    "size": 6223039,
+    "title": "Sunday Puzzle: Hidden Cities"
+  },
+  "https://www.npr.org/2023/11/19/1214042380/sunday-puzzle-linking-arms": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/11/20231119_wesun_puzzle_11_19_23.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with Stephen Portnoy of Hillsboro, Oregon and Weekend Edition puzzlemaster, Will Shortz.",
+    "duration": 394,
+    "link": "https://www.npr.org/2023/11/19/1214042380/sunday-puzzle-linking-arms",
+    "pubDate": "Sun, 19 Nov 2023 07:53:14 -0500",
+    "size": 6316244,
+    "title": "Sunday Puzzle: Linking Arms"
+  },
+  "https://www.npr.org/2023/12/10/1218176211/sunday-puzzle-clues-come-in-twos": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/12/20231210_wesun_sunday_puzzle_clues_come_in_twos.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with listener Xavier Smith and puzzle master Will Shortz.",
+    "duration": 361,
+    "link": "https://www.npr.org/2023/12/10/1218176211/sunday-puzzle-clues-come-in-twos",
+    "pubDate": "Sun, 10 Dec 2023 07:55:37 -0500",
+    "size": 5784182,
+    "title": "Sunday Puzzle: Clues Come in Twos"
+  },
+  "https://www.npr.org/2023/12/17/1219087442/sunday-puzzle-s-n-no-l": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2023/12/20231217_wesun_sunday_puzzle_sn_no_l.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with listener Crystal VanArtsdalen and puzzle master Will Shortz.",
+    "duration": 359,
+    "link": "https://www.npr.org/2023/12/17/1219087442/sunday-puzzle-s-n-no-l",
+    "pubDate": "Sun, 17 Dec 2023 07:52:27 -0500",
+    "size": 5745729,
+    "title": "Sunday Puzzle: S.N. no L"
+  },
+  "https://www.npr.org/2024/01/07/1223294475/sunday-puzzle-silent-letters": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/01/20240107_wesun_sunday_puzzle_01072023.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with listener Tom Moosebrugger of Columbus, Ohio and puzzle master Will Shortz.",
+    "duration": 368,
+    "link": "https://www.npr.org/2024/01/07/1223294475/sunday-puzzle-silent-letters",
+    "pubDate": "Sun, 07 Jan 2024 08:10:19 -0500",
+    "size": 5893269,
+    "title": "Sunday Puzzle: Silent Letters"
+  },
+  "https://www.npr.org/2024/01/14/1224611411/sunday-puzzle-true-or-false": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/01/20240114_wesun_sunday_puzzle_11424.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with listener Alan Christensen of Shoreline, Wash. and puzzle master Will Shortz.",
+    "duration": 338,
+    "link": "https://www.npr.org/2024/01/14/1224611411/sunday-puzzle-true-or-false",
+    "pubDate": "Sun, 14 Jan 2024 08:17:57 -0500",
+    "size": 5409690,
+    "title": "Sunday Puzzle: True or False"
+  },
+  "https://www.npr.org/2024/01/28/1227420115/sunday-puzzle-in-and-out": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/01/20240128_wesun_sunday_puzzle_in_and_out.mp3",
+    "description": "Ayesha Rascoe plays the puzzle with NPR Puzzle Master Will Shortz and listener Chris Olig from Verona, Wisconsin.",
+    "duration": 365,
+    "link": "https://www.npr.org/2024/01/28/1227420115/sunday-puzzle-in-and-out",
+    "pubDate": "Sun, 28 Jan 2024 08:00:03 -0500",
+    "size": 5850637,
+    "title": "Sunday Puzzle: In and Out"
+  },
+  "https://www.npr.org/2024/02/04/1228625144/sunday-puzzle-inside-the-country": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/02/20240204_wesun_sunday_puzzle_inside_the_country.mp3",
+    "description": "NPR's Elissa Nadworny plays the puzzle with NPR Puzzle Master Will Shortz and listener Eric Feinstein from Ossining, New York.",
+    "duration": 374,
+    "link": "https://www.npr.org/2024/02/04/1228625144/sunday-puzzle-inside-the-country",
+    "pubDate": "Sun, 04 Feb 2024 07:59:49 -0500",
+    "size": 5996505,
+    "title": "Sunday Puzzle: Inside the Country"
+  },
+  "https://www.npr.org/2024/02/18/1232027200/sunday-puzzle-p-is-for-president": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/02/20240218_wesun_sunday_puzzle_p_is_for_president.mp3",
+    "description": "NPR's Don Gonyea plays the puzzle with guest puzzler Greg Pliska and listener Dave Govertsen from Park Ridge, Illinois.",
+    "duration": 381,
+    "link": "https://www.npr.org/2024/02/18/1232027200/sunday-puzzle-p-is-for-president",
+    "pubDate": "Sun, 18 Feb 2024 08:04:25 -0500",
+    "size": 6111444,
+    "title": "Sunday Puzzle: P is for President"
+  },
+  "https://www.npr.org/2024/03/31/1241835238/sunday-puzzle-in-like-a-lion-and-out-like-lamb": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/03/20240331_wesun_sunday_puzzle_in_like_a_lion_and_out_like_lamb.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with guest Puzzlemaster Greg Pliska and Wisconsin Public Radio listener Eric Maixner of Appleton, Wisc.",
+    "duration": 386,
+    "link": "https://www.npr.org/2024/03/31/1241835238/sunday-puzzle-in-like-a-lion-and-out-like-lamb",
+    "pubDate": "Sun, 31 Mar 2024 08:07:14 -0400",
+    "size": 6179153,
+    "title": "Sunday Puzzle: In like a lion and out like lamb"
+  },
+  "https://www.npr.org/2024/04/07/1243253871/sunday-puzzle-idioms-for-the-eclipse": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/04/20240407_wesun_sunday_puzzle_idioms_for_the_eclipse_.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with guest Puzzlemaster Greg Pliska and WBEZ listener Rich Foss of Lake Forest, Ill.",
+    "duration": 377,
+    "link": "https://www.npr.org/2024/04/07/1243253871/sunday-puzzle-idioms-for-the-eclipse",
+    "pubDate": "Sun, 07 Apr 2024 08:00:25 -0400",
+    "size": 6039137,
+    "title": "Sunday Puzzle: Idioms for the eclipse"
+  },
+  "https://www.npr.org/2024/05/12/1250440016/sunday-puzzle-six-letter-words-with-four-vowels-and-two-consonants": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/05/20240512_wesun_sunday_puzzle_six-letter_words_with_four_vowels_and_two_consonants.mp3",
+    "description": "NPR's Ayesha Rascoe plays the puzzle with KQED listener Michael Kahan of Mountain View, Calif., and Puzzlemaster Will Shortz.",
+    "duration": 359,
+    "link": "https://www.npr.org/2024/05/12/1250440016/sunday-puzzle-six-letter-words-with-four-vowels-and-two-consonants",
+    "pubDate": "Sun, 12 May 2024 08:09:12 -0400",
+    "size": 5746147,
+    "title": "Sunday Puzzle: Six-letter words with four vowels and two consonants"
+  },
+  "https://www.npr.org/2024/05/19/1252309979/sunday-puzzle-complete-the-compound-with-these-animal-connections": {
+    "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/05/20240519_wesun_sunday_puzzle_complete_the_compound_with_these_animal_connections_.mp3",
+    "description": "NPR's Tamara Keith plays the puzzle with KQED listener Craig Hamiliton of Mountain View, Calif., and Weekend Edition puzzlemaster Will Shortz.",
+    "duration": 346,
+    "link": "https://www.npr.org/2024/05/19/1252309979/sunday-puzzle-complete-the-compound-with-these-animal-connections",
+    "pubDate": "Sun, 19 May 2024 07:59:40 -0400",
+    "size": 5538422,
+    "title": "Sunday Puzzle: Complete the compound with these animal connections!"
+  },
   "https://www.npr.org/2024/05/26/nx-s1-4977551/sunday-puzzle-name-these-iconic-u-s-summer-vacation-destinations": {
     "audio": "https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2024/05/20240526_wesun_sunday_puzzle_name_these_iconic_u.s._summer_vacation_destinations.mp3",
     "description": "NPR's Ayesha Rascoe plays the puzzle with KNSR listener Tom Hergert of St. Cloud, Minnesota, and Weekend Edition puzzlemaster Will Shortz.",
