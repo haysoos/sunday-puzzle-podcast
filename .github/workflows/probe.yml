@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-          for u in https://www.npr.org/2024/01/07/1223294475/sunday-puzzle-silent-letters https://www.npr.org/2018/01/07/576088566/sunday-puzzle-a-stately-challenge https://www.npr.org/2026/12/13/g-s1-158640/sunday-puzzle-five-six-seven-eight; do
-            curl -s --compressed -A "$UA" -H "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8" -H "Accept-Language: en-US,en;q=0.9" "$u" -o t.html -w "%{http_code} %{size_download} $u\n"; grep -o 'ondemand[^"&]*mp3' t.html | head -1
-          done
+          curl -s --max-time 90 "https://web.archive.org/cdx/search/cdx?url=npr.org/2024/01/07/1223294475/*&fl=timestamp,original,statuscode&limit=3" -w "\ncdx %{http_code}\n"
+          curl -sL --max-time 90 "https://web.archive.org/web/2024id_/https://www.npr.org/2024/01/07/1223294475/sunday-puzzle-silent-letters" -o t.html -w "snap %{http_code} %{size_download}\n"; grep -o 'ondemand[^"&]*mp3' t.html | head -1
+          curl -sL --max-time 90 "https://web.archive.org/web/2018id_/https://www.npr.org/2018/01/07/576088566/sunday-puzzle-a-stately-challenge" -o t.html -w "snap %{http_code} %{size_download}\n"; grep -o 'ondemand[^"&]*mp3' t.html | head -1
+          curl -sL --max-time 90 "https://web.archive.org/web/2005id_/http://www.npr.org/templates/story/story.php?storyId=4473090" -o t.html -w "snap %{http_code} %{size_download}\n"

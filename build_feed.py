@@ -52,8 +52,8 @@ def latest_stories():
         }
 
 
-def audio_for(story_url):
-    page = fetch(story_url)
+def audio_for(story_url, page=None):
+    page = page or fetch(story_url)
     for m in re.finditer(r"data-audio='([^']+)'", page):
         data = json.loads(html.unescape(m.group(1)))
         if data.get("available") and data.get("audioUrl"):
@@ -66,6 +66,42 @@ def audio_for(story_url):
                 "size": int(size.group(1)) if size else 0,
             }
     return None
+
+
+def meta(page, name):
+    m = re.search(r'<meta (?:property|name)="%s" content="([^"]*)"' % re.escape(name), page)
+    return html.unescape(m.group(1)).strip() if m else ""
+
+
+def backfill(db, url_file):
+    """Add older episodes from a list of story URLs (e.g. from NPR's sitemaps)."""
+    added = failed = 0
+    urls = [u.strip() for u in open(url_file) if u.strip() and not u.startswith("#")]
+    for url in urls:
+        if url in db:
+            continue
+        try:
+            page = fetch(url)
+        except Exception as e:
+            print(f"skip (fetch failed: {e}): {url}", file=sys.stderr)
+            failed += 1
+            continue
+        a = audio_for(url, page)
+        pub = re.search(r'"datePublished":"([^"]+)"', page)
+        if not a or not pub:
+            print(f"skip (no audio): {url}", file=sys.stderr)
+            continue
+        db[url] = {
+            "title": meta(page, "og:title"),
+            "description": meta(page, "og:description") or meta(page, "description"),
+            "pubDate": format_datetime(datetime.fromisoformat(pub.group(1))),
+            "link": url,
+            **a,
+        }
+        added += 1
+        print(f"added: {db[url]['pubDate'][:16]}  {db[url]['title']}")
+        time.sleep(1)
+    return added, failed
 
 
 def load_db():
@@ -104,6 +140,8 @@ def update(db):
 
 def build_feed(db):
     eps = sorted(db.values(), key=lambda e: parsedate_to_datetime(e["pubDate"]), reverse=True)
+    seen = set()  # NPR sometimes has two story pages for the same audio
+    eps = [e for e in eps if not (e["audio"] in seen or seen.add(e["audio"]))]
     esc = html.escape
     items = []
     for e in eps:
@@ -143,7 +181,10 @@ def build_feed(db):
 def main():
     os.makedirs(DOCS, exist_ok=True)
     db = load_db()
-    added, failed = update(db)
+    if len(sys.argv) == 3 and sys.argv[1] == "--backfill":
+        added, failed = backfill(db, sys.argv[2])
+    else:
+        added, failed = update(db)
     save_db(db)
     with open(FEED, "w") as f:
         f.write(build_feed(db))
