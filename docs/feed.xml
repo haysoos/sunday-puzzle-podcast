@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sunday Puzzle (unofficial feed)</title>
+    <link>https://www.npr.org/series/4473090/sunday-puzzle</link>
+    <description>Unofficial personal podcast feed of NPR's weekly Sunday Puzzle segment from Weekend Edition Sunday. Audio is streamed from NPR. Not affiliated with NPR.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 14 Dec 2026 00:05:02 +0000</lastBuildDate>
+    <itunes:author>NPR</itunes:author>
+    <itunes:image href="https://media.npr.org/assets/img/2020/10/10/sundaypuzzle-widecrop_custom-fc423904705b59dbf8067e7f24062444f00e986b.jpg"/>
+    <image><url>https://media.npr.org/assets/img/2020/10/10/sundaypuzzle-widecrop_custom-fc423904705b59dbf8067e7f24062444f00e986b.jpg</url><title>Sunday Puzzle (unofficial feed)</title><link>https://www.npr.org/series/4473090/sunday-puzzle</link></image>
+    <itunes:category text="Leisure"><itunes:category text="Games"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Sunday Puzzle: Five, six, seven, eight</title>
+      <description>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and LAist listener Katie Brennan.</description>
+      <itunes:summary>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and LAist listener Katie Brennan.</itunes:summary>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/13/g-s1-158640/sunday-puzzle-five-six-seven-eight</link>
+      <guid isPermaLink="false">https://www.npr.org/2026/12/13/g-s1-158640/sunday-puzzle-five-six-seven-eight</guid>
+      <enclosure url="https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2026/12/20261213_wesun_sunday_puzzle_five_six_seven_eight.mp3" length="6190855" type="audio/mpeg"/>
+      <itunes:duration>6:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sunday Puzzle: Ooh-ooh!</title>
+      <description>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and KERA listener Dan Levine.</description>
+      <itunes:summary>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and KERA listener Dan Levine.</itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 08:35:00 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/06/g-s1-156676/sunday-puzzle-ooh-ooh</link>
+      <guid isPermaLink="false">https://www.npr.org/2026/12/06/g-s1-156676/sunday-puzzle-ooh-ooh</guid>
+      <enclosure url="https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2026/12/20261206_wesun_sunday_puzzle_120626.mp3" length="6131505" type="audio/mpeg"/>
+      <itunes:duration>6:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sunday Puzzle: Take two</title>
+      <description>NPR&#x27;s Emily Feng plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and WUNC listener Danny Erickson.</description>
+      <itunes:summary>NPR&#x27;s Emily Feng plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and WUNC listener Danny Erickson.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 -0500</pubDate>
+      <link>https://www.npr.org/2026/11/29/g-s1-155701/sunday-puzzle-take-two</link>
+      <guid isPermaLink="false">https://www.npr.org/2026/11/29/g-s1-155701/sunday-puzzle-take-two</guid>
+      <enclosure url="https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2026/11/20261129_wesun_sunday_puzzle_112926.mp3" length="5740713" type="audio/mpeg"/>
+      <itunes:duration>5:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sunday Puzzle: What&#x27;s the only...</title>
+      <description>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and WNYC listener Joshua Coffey.</description>
+      <itunes:summary>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and WNYC listener Joshua Coffey.</itunes:summary>
+      <pubDate>Sun, 22 Nov 2026 08:00:00 -0500</pubDate>
+      <link>https://www.npr.org/2026/11/22/g-s1-154253/sunday-puzzle-whats-the-only</link>
+      <guid isPermaLink="false">https://www.npr.org/2026/11/22/g-s1-154253/sunday-puzzle-whats-the-only</guid>
+      <enclosure url="https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2026/11/20261122_wesun_sunday_puzzle_112226.mp3" length="5864848" type="audio/mpeg"/>
+      <itunes:duration>6:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sunday Puzzle: Grand opening</title>
+      <description>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and WCAI listener Dianne Harrison.</description>
+      <itunes:summary>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and WCAI listener Dianne Harrison.</itunes:summary>
+      <pubDate>Sun, 15 Nov 2026 10:52:56 -0500</pubDate>
+      <link>https://www.npr.org/2026/11/15/g-s1-153101/sunday-puzzle-grand-opening</link>
+      <guid isPermaLink="false">https://www.npr.org/2026/11/15/g-s1-153101/sunday-puzzle-grand-opening</guid>
+      <enclosure url="https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2026/11/20261115_wesun_sunday_puzzle_111526.mp3" length="5713128" type="audio/mpeg"/>
+      <itunes:duration>5:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sunday Puzzle: FLAGS</title>
+      <description>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and WUIS listener Sharon Huck.</description>
+      <itunes:summary>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and WUIS listener Sharon Huck.</itunes:summary>
+      <pubDate>Sun, 08 Nov 2026 07:59:00 -0500</pubDate>
+      <link>https://www.npr.org/2026/11/08/g-s1-151955/sunday-puzzle-flags</link>
+      <guid isPermaLink="false">https://www.npr.org/2026/11/08/g-s1-151955/sunday-puzzle-flags</guid>
+      <enclosure url="https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2026/11/20261108_wesun_sunday_puzzle_110826.mp3" length="5884073" type="audio/mpeg"/>
+      <itunes:duration>6:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sunday Puzzle: All over the place</title>
+      <description>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and WESA listener Deborah Freedman.</description>
+      <itunes:summary>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and WESA listener Deborah Freedman.</itunes:summary>
+      <pubDate>Sun, 01 Nov 2026 08:00:00 -0500</pubDate>
+      <link>https://www.npr.org/2026/11/01/g-s1-150370/sunday-puzzle-all-over-the-place</link>
+      <guid isPermaLink="false">https://www.npr.org/2026/11/01/g-s1-150370/sunday-puzzle-all-over-the-place</guid>
+      <enclosure url="https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2026/11/20261101_wesun_sunday_puzzle_110126.mp3" length="6631802" type="audio/mpeg"/>
+      <itunes:duration>6:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sunday Puzzle: BRB</title>
+      <description>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and WUOT listener Jordan Bogdan of Oak Ridge, Tennessee.</description>
+      <itunes:summary>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and WUOT listener Jordan Bogdan of Oak Ridge, Tennessee.</itunes:summary>
+      <pubDate>Sun, 25 Oct 2026 12:30:00 -0400</pubDate>
+      <link>https://www.npr.org/2026/10/25/g-s1-149108/sunday-puzzle-brb</link>
+      <guid isPermaLink="false">https://www.npr.org/2026/10/25/g-s1-149108/sunday-puzzle-brb</guid>
+      <enclosure url="https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2026/10/20261025_wesun_sunday_puzzle_brb.mp3" length="6541105" type="audio/mpeg"/>
+      <itunes:duration>6:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sunday Puzzle: Under the weather</title>
+      <description>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and KUWR listener Paula Egan Wright of Cheyenne, Wyoming.</description>
+      <itunes:summary>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and KUWR listener Paula Egan Wright of Cheyenne, Wyoming.</itunes:summary>
+      <pubDate>Sun, 18 Oct 2026 07:00:00 -0400</pubDate>
+      <link>https://www.npr.org/2026/10/18/g-s1-148233/sunday-puzzle-under-the-weather</link>
+      <guid isPermaLink="false">https://www.npr.org/2026/10/18/g-s1-148233/sunday-puzzle-under-the-weather</guid>
+      <enclosure url="https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2026/10/20261018_wesun_sunday_puzzle_101826.mp3" length="5812602" type="audio/mpeg"/>
+      <itunes:duration>6:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sunday Puzzle: Back to school</title>
+      <description>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and LAist listener Bill Etienne of Laguna Niguel, California.</description>
+      <itunes:summary>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and LAist listener Bill Etienne of Laguna Niguel, California.</itunes:summary>
+      <pubDate>Sun, 11 Oct 2026 07:55:05 -0400</pubDate>
+      <link>https://www.npr.org/2026/10/11/g-s1-147131/sunday-puzzle-back-to-school</link>
+      <guid isPermaLink="false">https://www.npr.org/2026/10/11/g-s1-147131/sunday-puzzle-back-to-school</guid>
+      <enclosure url="https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2026/10/20261011_wesun_sunday_puzzle_101126.mp3" length="5637059" type="audio/mpeg"/>
+      <itunes:duration>5:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
