@@ -1,0 +1,12 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in https://www.npr.org/2023/06/04/1179475233/sunday-puzzle-you-tor-through-it https://www.npr.org/2018/06/24/622526260/sunday-puzzle-just-so; do
+            curl -sL --max-time 60 "https://web.archive.org/web/2026id_/$u" -o p.html -w "== %{http_code} %{size_download} %{url_effective}\n"
+            grep -oiE '.{0,80}(\.mp3|audioUrl|data-audio|"audio|nprone|listen).{0,160}' p.html | head -8
+            sleep 15
+          done
