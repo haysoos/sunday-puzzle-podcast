@@ -5,7 +5,8 @@
     <link>https://www.npr.org/series/4473090/sunday-puzzle</link>
     <description>Unofficial personal podcast feed of NPR's weekly Sunday Puzzle segment from Weekend Edition Sunday. Audio is streamed from NPR. Not affiliated with NPR.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:05:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:09:05 +0000</lastBuildDate>
+    <atom:link href="https://haysoos.github.io/sunday-puzzle-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>NPR</itunes:author>
     <itunes:image href="https://media.npr.org/assets/img/2020/10/10/sundaypuzzle-widecrop_custom-fc423904705b59dbf8067e7f24062444f00e986b.jpg"/>
     <image><url>https://media.npr.org/assets/img/2020/10/10/sundaypuzzle-widecrop_custom-fc423904705b59dbf8067e7f24062444f00e986b.jpg</url><title>Sunday Puzzle (unofficial feed)</title><link>https://www.npr.org/series/4473090/sunday-puzzle</link></image>
