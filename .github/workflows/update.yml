@@ -5,6 +5,7 @@ on:
     - cron: "0 3 * * 1"    # Sunday night ET (catch late posts)
     - cron: "0 15 * * 2"   # Tuesday backup
   workflow_dispatch:
+concurrency: feed
 permissions:
   contents: write
 jobs:

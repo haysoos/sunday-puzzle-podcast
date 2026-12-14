@@ -65,7 +65,21 @@ def audio_for(story_url, page=None):
                 "duration": int(data.get("duration") or 0),
                 "size": int(size.group(1)) if size else 0,
             }
+    # Older page templates: take the first Weekend Edition Sunday mp3 link.
+    m = re.search(r"https?:(?:\\?/){2}ondemand\.npr\.org[^\"'&?\s]*?\.mp3", page)
+    if m:
+        return {"audio": m.group(0).replace("\\/", "/").replace("http:", "https:"), "duration": 0, "size": 0}
     return None
+
+
+def head_size(url):
+    """Return the mp3's size in bytes, or None if NPR no longer serves it."""
+    req = urllib.request.Request(url, method="HEAD", headers=HEADERS)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return int(r.headers.get("Content-Length") or 0)
+    except Exception:
+        return None
 
 
 def meta(page, name):
@@ -73,33 +87,70 @@ def meta(page, name):
     return html.unescape(m.group(1)).strip() if m else ""
 
 
+def fetch_story(url):
+    """Fetch a story page; NPR blocks old numeric-ID URLs, so fall back to the
+    Wayback Machine's newest copy of the page."""
+    try:
+        return fetch(url)
+    except Exception as e:
+        if "403" not in str(e):
+            raise
+    last = None
+    for attempt in range(4):
+        try:
+            time.sleep(3 + attempt * 10)
+            return fetch(f"https://web.archive.org/web/2026id_/{url}")
+        except Exception as e:
+            last = e
+            if "404" in str(e):
+                break
+    raise last
+
+
 def backfill(db, url_file):
     """Add older episodes from a list of story URLs (e.g. from NPR's sitemaps)."""
     added = failed = 0
     urls = [u.strip() for u in open(url_file) if u.strip() and not u.startswith("#")]
-    for url in urls:
+    known_audio = {e["audio"] for e in db.values()}
+    for i, url in enumerate(urls):
         if url in db:
             continue
         try:
-            page = fetch(url)
+            page = fetch_story(url)
         except Exception as e:
             print(f"skip (fetch failed: {e}): {url}", file=sys.stderr)
             failed += 1
             continue
         a = audio_for(url, page)
-        pub = re.search(r'"datePublished":"([^"]+)"', page)
-        if not a or not pub:
-            print(f"skip (no audio): {url}", file=sys.stderr)
+        if not a:
+            print(f"skip (no audio on page): {url}", file=sys.stderr)
             continue
+        if a["audio"] in known_audio:
+            continue
+        size = head_size(a["audio"])
+        if size is None:
+            print(f"skip (mp3 gone): {url}", file=sys.stderr)
+            continue
+        a["size"] = a["size"] or size
+        pub = re.search(r'"datePublished":"([^"]+)"', page)
+        if pub:
+            when = datetime.fromisoformat(pub.group(1).replace("Z", "+00:00"))
+        else:  # fall back to the date in the URL, 8am Eastern
+            y, mo, d = re.search(r"/(\d{4})/(\d{2})/(\d{2})/", url).groups()
+            when = datetime.fromisoformat(f"{y}-{mo}-{d}T08:00:00-05:00")
+        title = meta(page, "og:title") or url.rstrip("/").split("/")[-1].replace("-", " ").capitalize()
         db[url] = {
-            "title": meta(page, "og:title"),
+            "title": title,
             "description": meta(page, "og:description") or meta(page, "description"),
-            "pubDate": format_datetime(datetime.fromisoformat(pub.group(1))),
+            "pubDate": format_datetime(when),
             "link": url,
             **a,
         }
+        known_audio.add(a["audio"])
         added += 1
-        print(f"added: {db[url]['pubDate'][:16]}  {db[url]['title']}")
+        print(f"added: {db[url]['pubDate'][:16]}  {title}")
+        if added % 25 == 0:
+            save_db(db)
         time.sleep(1)
     return added, failed
 
@@ -154,8 +205,7 @@ def build_feed(db):
       <link>{esc(e['link'])}</link>
       <guid isPermaLink="false">{esc(e['link'])}</guid>
       <enclosure url="{esc(e['audio'])}" length="{e['size']}" type="audio/mpeg"/>
-      <itunes:duration>{d // 60}:{d % 60:02d}</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+{f"      <itunes:duration>{d // 60}:{d % 60:02d}</itunes:duration>{chr(10)}" if d else ""}      <itunes:explicit>false</itunes:explicit>
     </item>""")
     self_link = f'\n    <atom:link href="{esc(FEED_URL)}" rel="self" type="application/rss+xml"/>' if FEED_URL else ""
     now = format_datetime(datetime.now(timezone.utc))
