@@ -82,7 +82,7 @@ def save_db(db):
 
 
 def update(db):
-    added = 0
+    added = failed = 0
     for s in latest_stories():
         if s["link"] in db:
             continue
@@ -90,6 +90,7 @@ def update(db):
             a = audio_for(s["link"])
         except Exception as e:  # keep going; retry next run
             print(f"skip (fetch failed: {e}): {s['link']}", file=sys.stderr)
+            failed += 1
             continue
         if not a:
             print(f"skip (no audio yet): {s['link']}", file=sys.stderr)
@@ -98,7 +99,7 @@ def update(db):
         added += 1
         print(f"added: {s['title']}")
         time.sleep(1)
-    return added
+    return added, failed
 
 
 def build_feed(db):
@@ -142,11 +143,13 @@ def build_feed(db):
 def main():
     os.makedirs(DOCS, exist_ok=True)
     db = load_db()
-    added = update(db)
+    added, failed = update(db)
     save_db(db)
     with open(FEED, "w") as f:
         f.write(build_feed(db))
     print(f"{added} new, {len(db)} total episodes -> {FEED}")
+    if failed:
+        sys.exit(f"{failed} story page(s) could not be fetched (blocked by NPR?)")
 
 
 if __name__ == "__main__":
