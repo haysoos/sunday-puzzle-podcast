@@ -5,12 +5,24 @@
     <link>https://www.npr.org/series/4473090/sunday-puzzle</link>
     <description>Unofficial personal podcast feed of NPR's weekly Sunday Puzzle segment from Weekend Edition Sunday. Audio is streamed from NPR. Not affiliated with NPR.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 02:46:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:05:33 +0000</lastBuildDate>
+    <atom:link href="https://haysoos.github.io/sunday-puzzle-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>NPR</itunes:author>
     <itunes:image href="https://media.npr.org/assets/img/2020/10/10/sundaypuzzle-widecrop_custom-fc423904705b59dbf8067e7f24062444f00e986b.jpg"/>
     <image><url>https://media.npr.org/assets/img/2020/10/10/sundaypuzzle-widecrop_custom-fc423904705b59dbf8067e7f24062444f00e986b.jpg</url><title>Sunday Puzzle (unofficial feed)</title><link>https://www.npr.org/series/4473090/sunday-puzzle</link></image>
     <itunes:category text="Leisure"><itunes:category text="Games"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Sunday Puzzle: CA-T!</title>
+      <description>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and LAist listener Michael Aleman.</description>
+      <itunes:summary>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and LAist listener Michael Aleman.</itunes:summary>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 -0500</pubDate>
+      <link>https://www.npr.org/2026/12/20/nx-s1-6081455/sunday-puzzle-ca-t</link>
+      <guid isPermaLink="false">https://www.npr.org/2026/12/20/nx-s1-6081455/sunday-puzzle-ca-t</guid>
+      <enclosure url="https://ondemand.npr.org/anon.npr-mp3/npr/wesun/2026/12/20261220_wesun_sunday_puzzle_ca-t.mp3" length="6200468" type="audio/mpeg"/>
+      <itunes:duration>6:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sunday Puzzle: Five, six, seven, eight</title>
       <description>NPR&#x27;s Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and LAist listener Katie Brennan.</description>
